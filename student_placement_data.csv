@@ -1,0 +1,1501 @@
+Student_ID,Age,Gender,Degree,Branch,CGPA,Internships,Projects,Aptitude_Score,Communication_Score,Backlogs,Training_Hours,Placement_Status
+STU0001,26,Male,M.Tech,IT,7.49,0,0,78,77,0,49,No
+STU0002,26,Female,B.Sc,Mathematics,7.1,0,0,55,73,0,86,No
+STU0003,21,Male,B.Tech,Mathematics,8.59,1,1,,75,0,169,No
+STU0004,24,Female,B.Sc,IT,,0,4,60,64,1,114,Yes
+STU0005,26,Female,M.Tech,Computer Science,6.64,2,3,63,59,0,45,Yes
+STU0006,20,Female,B.Tech,Other,,2,0,62,53,0,119,No
+STU0007,21,Male,B.Sc,Civil,6.35,0,1,59,,0,32,No
+STU0008,20,Female,MCA,Other,,0,3,54,49,2,70,Yes
+STU0009,23,Male,B.Tech,Electronics,8.21,1,1,67,59,1,,No
+STU0010,24,Male,B.Tech,Civil,5.91,2,2,89,66,1,44,Yes
+STU0011,26,,B.Sc,Civil,8.46,1,3,64,90,0,0,No
+STU0012,21,Male,B.Tech,Electronics,6.31,,2,50,69,0,84,No
+STU0013,24,Male,B.Sc,Mathematics,,1,4,,76,0,39,No
+STU0014,25,Female,B.Tech,Mechanical,7.45,1,1,61,52,0,75,No
+STU0015,20,Male,MCA,Other,8.46,1,3,,88,2,101,No
+STU0016,25,Male,B.Tech,Civil,8.05,1,2,77,86,3,10,No
+STU0017,20,Female,B.Tech,Other,9.95,1,2,86,44,0,72,Yes
+STU0018,25,Male,B.Tech,Other,,0,3,,77,0,100,No
+STU0019,21,Female,B.Tech,Electronics,5.79,1,2,64,41,0,28,No
+STU0020,25,Female,M.Tech,IT,8.61,0,5,29,,0,81,Yes
+STU0021,23,Male,B.Tech,Other,6.36,1,1,68,83,1,120,No
+STU0022,25,Female,B.Tech,Electronics,6.04,1,2,,65,2,45,No
+STU0023,20,Male,B.Tech,Computer Science,6.93,1,1,,53,1,111,No
+STU0024,23,Female,B.Tech,,6.85,1,4,93,83,1,87,Yes
+STU0025,23,Female,B.Tech,Computer Science,7.89,3,3,67,65,0,63,No
+STU0026,23,Male,B.Sc,Electronics,7.21,1,3,70,68,0,,Yes
+STU0027,26,Male,MCA,Electronics,6.36,0,2,77,,0,115,No
+STU0028,23,Male,B.Tech,Other,8.09,,0,72,68,2,58,Yes
+STU0029,21,Female,B.Tech,Electronics,8.12,0,1,55,49,0,62,No
+STU0030,20,Male,B.Tech,Civil,7.72,0,1,63,,0,130,Yes
+STU0031,26,Female,B.Tech,IT,7.89,0,2,95,,0,105,Yes
+STU0032,21,Male,M.Tech,Mathematics,7.8,0,1,73,63,0,108,Yes
+STU0033,23,,B.Tech,Mathematics,9.27,,3,66,81,2,90,Yes
+STU0034,20,Male,B.Tech,Computer Science,7.2,1,4,59,68,0,,No
+STU0035,22,Male,MCA,Mechanical,7.1,,2,58,60,0,121,No
+STU0036,21,Female,BCA,Mechanical,6.31,,1,68,55,1,47,No
+STU0037,24,Male,B.Sc,Other,7.24,0,2,99,43,1,134,Yes
+STU0038,25,Male,B.Sc,,6.91,2,3,,63,1,62,No
+STU0039,25,Female,B.Sc,Mechanical,7.28,0,2,86,65,0,,No
+STU0040,23,Male,MCA,Civil,6.69,1,3,40,60,0,118,No
+STU0041,25,Male,BCA,Other,8.38,1,0,83,69,1,94,Yes
+STU0042,24,,B.Tech,Mechanical,6.55,,2,66,87,3,73,No
+STU0043,24,Male,B.Tech,Civil,8.43,2,3,54,77,,38,Yes
+STU0044,25,Male,B.Sc,Mathematics,7.44,3,3,58,86,0,85,Yes
+STU0045,23,Male,B.Tech,Civil,,0,1,74,74,0,,Yes
+STU0046,24,Male,BCA,Computer Science,7.9,0,3,67,43,1,67,No
+STU0047,24,Male,BCA,Other,8.37,0,2,,77,2,32,Yes
+STU0048,23,Male,BCA,Electronics,9.38,0,0,100,71,0,6,Yes
+STU0049,25,Male,B.Tech,IT,,0,3,31,41,0,16,No
+STU0050,21,,B.Tech,IT,7.09,2,3,69,27,0,29,No
+STU0051,26,Female,B.Tech,Electronics,7.94,0,1,74,72,1,110,No
+STU0052,22,Male,B.Sc,Electronics,8.68,2,1,83,65,0,103,Yes
+STU0053,23,Female,B.Tech,Computer Science,6.78,,3,,65,0,113,No
+STU0054,26,,B.Sc,Civil,,0,1,62,82,0,106,No
+STU0055,20,Female,B.Sc,Other,6.53,0,2,60,83,4,71,No
+STU0056,24,Female,B.Tech,Civil,8.29,2,1,65,63,0,53,Yes
+STU0057,26,Female,B.Tech,IT,7.36,0,4,,66,0,97,No
+STU0058,20,Male,B.Tech,IT,6.96,2,0,58,68,0,63,No
+STU0059,22,Male,MCA,IT,7.64,0,,74,54,0,172,Yes
+STU0060,24,Female,B.Sc,Civil,7.11,0,2,73,,0,0,No
+STU0061,26,Female,MCA,Mechanical,,1,5,81,45,2,98,Yes
+STU0062,22,Male,B.Tech,Computer Science,7.79,3,4,32,62,0,53,Yes
+STU0063,20,Male,BCA,Electronics,6.94,1,2,43,70,0,87,Yes
+STU0064,25,Female,B.Sc,Civil,8.05,0,4,100,80,0,,Yes
+STU0065,22,Female,M.Tech,Mechanical,7.21,1,3,70,,1,168,No
+STU0066,24,Male,B.Sc,Other,6.95,1,,74,65,0,74,Yes
+STU0067,23,Male,B.Tech,Computer Science,8.14,0,2,43,53,3,83,No
+STU0068,20,Male,B.Tech,IT,6.83,1,2,54,53,0,,Yes
+STU0069,24,Female,B.Tech,Civil,6.61,2,1,59,46,3,99,No
+STU0070,24,,B.Tech,,7.08,1,2,59,61,0,41,Yes
+STU0071,22,Male,B.Tech,Other,8.85,1,1,92,,3,100,No
+STU0072,26,Female,B.Tech,Other,,0,1,76,66,,90,Yes
+STU0073,26,Male,B.Tech,Other,,2,2,64,77,1,142,Yes
+STU0074,24,Male,MCA,Civil,7.71,0,3,52,65,,71,No
+STU0075,26,Male,MCA,Other,5.12,0,0,36,78,2,78,No
+STU0076,26,Male,B.Sc,,7.89,1,2,56,51,1,119,Yes
+STU0077,24,Male,B.Tech,IT,7.62,1,1,,,0,0,No
+STU0078,24,Male,B.Tech,Electronics,7.99,0,3,80,64,0,161,Yes
+STU0079,26,Male,B.Sc,Computer Science,8.15,0,1,83,69,0,0,Yes
+STU0080,22,Female,B.Sc,Civil,8.62,3,3,,,0,0,Yes
+STU0081,25,Male,MCA,Other,8.24,2,1,84,46,0,59,Yes
+STU0082,26,Male,M.Tech,Mathematics,7.28,0,4,51,85,0,89,Yes
+STU0083,25,Male,,Other,6.64,2,3,69,56,1,133,No
+STU0084,23,Female,,Mechanical,7.19,1,2,55,65,1,174,No
+STU0085,23,Female,B.Tech,,6.65,0,3,72,53,0,55,Yes
+STU0086,26,Female,B.Tech,Other,7.31,1,1,86,70,0,77,Yes
+STU0087,25,Female,B.Sc,IT,8.49,0,2,79,82,0,83,Yes
+STU0088,20,Male,B.Tech,Civil,7.65,3,2,69,45,1,99,No
+STU0089,25,Male,B.Tech,IT,7.54,3,3,69,62,0,67,Yes
+STU0090,26,Female,B.Sc,Computer Science,6.16,0,3,70,69,0,62,No
+STU0091,26,Female,B.Tech,Electronics,8.45,1,1,68,100,1,106,Yes
+STU0092,21,Female,B.Sc,IT,8.73,1,0,60,59,1,142,Yes
+STU0093,23,,MCA,Mathematics,7.24,2,2,71,74,0,130,Yes
+STU0094,23,Male,B.Tech,Computer Science,8.71,1,5,81,53,1,93,Yes
+STU0095,24,Male,BCA,Computer Science,6.15,1,2,39,83,0,88,Yes
+STU0096,23,Male,M.Tech,Other,6.14,0,3,36,45,0,87,No
+STU0097,21,Male,B.Tech,Mechanical,,1,5,70,69,0,63,Yes
+STU0098,26,Female,B.Sc,IT,7.13,1,4,,73,0,142,Yes
+STU0099,21,Female,B.Tech,Electronics,,1,1,77,55,0,106,Yes
+STU0100,24,Male,BCA,Mechanical,6.27,3,1,71,85,0,70,Yes
+STU0101,23,Male,,Electronics,6.54,0,1,52,68,,84,No
+STU0102,22,Female,B.Tech,Electronics,6.7,0,4,69,,0,90,No
+STU0103,24,Other,B.Tech,Electronics,,0,2,46,81,0,79,No
+STU0104,25,Female,B.Tech,Civil,7.21,1,2,,29,0,153,No
+STU0105,25,Female,M.Tech,Mathematics,8.62,1,2,94,61,0,36,Yes
+STU0106,24,Female,B.Tech,Electronics,7.39,1,3,58,48,1,51,No
+STU0107,25,Male,B.Tech,Electronics,9.21,,3,72,68,0,,Yes
+STU0108,20,Female,BCA,Mechanical,8.02,0,2,73,55,0,63,Yes
+STU0109,22,Male,M.Tech,IT,7.59,0,4,37,43,0,95,Yes
+STU0110,25,Female,B.Tech,Electronics,9.26,2,,,61,0,119,Yes
+STU0111,20,Female,B.Sc,Mechanical,7.32,,4,85,67,0,65,Yes
+STU0112,26,Female,B.Tech,Mathematics,7.7,2,2,75,46,2,11,No
+STU0113,21,Male,B.Sc,Mathematics,,0,2,55,,,38,No
+STU0114,20,Female,BCA,Other,6.8,0,3,56,68,1,31,No
+STU0115,22,Male,B.Tech,,6.72,0,1,,,,52,Yes
+STU0116,23,Female,B.Tech,Mathematics,7.6,1,2,80,62,0,87,No
+STU0117,21,Male,B.Sc,Electronics,8.03,1,4,87,88,2,53,No
+STU0118,25,Female,M.Tech,Computer Science,,2,3,89,61,3,97,Yes
+STU0119,26,Male,MCA,Electronics,7.48,1,2,65,83,0,138,Yes
+STU0120,20,Male,B.Tech,Other,5,1,0,42,55,0,73,No
+STU0121,22,Female,B.Sc,Civil,7.75,2,4,69,57,0,132,Yes
+STU0122,25,Female,B.Tech,Other,5,1,4,60,67,2,45,No
+STU0123,21,Male,B.Tech,,9.41,2,5,77,89,0,133,Yes
+STU0124,26,Female,B.Tech,Other,5.93,1,3,66,72,1,67,No
+STU0125,26,Male,B.Tech,Mathematics,8.02,1,2,73,,0,117,Yes
+STU0126,20,Female,,IT,6.62,2,2,67,63,0,20,No
+STU0127,23,Female,BCA,Electronics,5.55,1,4,70,66,0,110,Yes
+STU0128,23,Male,B.Sc,Computer Science,6.7,1,1,46,66,0,49,No
+STU0129,21,Female,B.Tech,Computer Science,8.19,0,,75,80,0,57,No
+STU0130,24,Female,B.Sc,Mechanical,,0,2,40,84,0,57,No
+STU0131,25,Male,BCA,Mechanical,8.41,0,3,80,72,0,170,Yes
+STU0132,20,Male,B.Tech,Civil,8.09,2,2,,69,0,,No
+STU0133,26,Female,B.Sc,Other,,1,3,83,81,1,25,Yes
+STU0134,21,Female,M.Tech,Electronics,7.86,3,4,83,78,0,7,Yes
+STU0135,20,Male,B.Tech,IT,6.21,0,2,62,53,1,46,No
+STU0136,20,Male,B.Tech,IT,6.04,1,4,49,66,0,93,Yes
+STU0137,21,Female,B.Sc,Other,7.46,1,2,72,69,0,107,Yes
+STU0138,20,Female,B.Tech,Electronics,6.84,1,3,53,72,0,152,No
+STU0139,21,Female,B.Tech,Other,8.28,0,3,65,69,0,127,Yes
+STU0140,21,Male,B.Tech,Other,7.63,0,2,93,56,0,125,Yes
+STU0141,22,Male,B.Tech,Mathematics,8.54,0,,59,58,1,95,No
+STU0142,24,Female,B.Tech,Civil,,2,5,66,57,0,95,Yes
+STU0143,20,Male,B.Sc,Electronics,7.61,1,4,88,76,0,29,Yes
+STU0144,21,Male,B.Tech,IT,7.34,1,4,71,,0,0,Yes
+STU0145,26,Male,MCA,Electronics,,0,3,51,,0,79,Yes
+STU0146,20,Female,B.Sc,IT,6.92,0,2,74,73,1,76,Yes
+STU0147,21,Female,B.Tech,Electronics,6.49,0,2,,59,1,76,No
+STU0148,23,,B.Tech,Other,6.8,2,2,65,72,0,104,No
+STU0149,22,Male,M.Tech,Electronics,,0,3,79,71,0,39,No
+STU0150,22,Male,BCA,,8.31,1,1,90,74,1,49,No
+STU0151,22,Female,B.Tech,Other,8.07,0,2,66,64,0,,No
+STU0152,22,Female,M.Tech,Other,7.58,0,1,63,76,2,179,No
+STU0153,20,Female,,Computer Science,6.83,0,1,52,,1,109,No
+STU0154,22,Male,BCA,Computer Science,5.63,0,4,84,75,1,81,Yes
+STU0155,22,Male,BCA,Computer Science,,1,1,42,77,3,144,No
+STU0156,25,Female,B.Tech,Computer Science,7.16,1,3,72,72,0,2,No
+STU0157,25,Male,B.Tech,Mechanical,,2,3,73,62,0,45,Yes
+STU0158,21,Male,B.Sc,Computer Science,6.68,0,3,54,50,0,109,No
+STU0159,20,Male,B.Tech,Electronics,8.3,0,1,44,68,0,11,No
+STU0160,21,Male,B.Sc,,8.04,0,0,54,56,2,35,No
+STU0161,23,Male,B.Tech,Computer Science,6.85,1,2,56,73,0,72,Yes
+STU0162,24,Female,BCA,Other,7.16,0,3,41,93,0,99,No
+STU0163,20,,B.Sc,Other,6.8,2,2,61,48,1,0,No
+STU0164,23,Female,BCA,Other,6.51,0,5,57,67,0,120,Yes
+STU0165,26,Female,MCA,IT,7.69,2,3,76,53,0,65,Yes
+STU0166,26,Female,B.Tech,Other,6.36,1,2,43,81,2,97,No
+STU0167,21,Male,BCA,IT,7.91,,3,62,71,4,107,No
+STU0168,22,Female,B.Tech,Mechanical,6.73,1,,,60,2,31,No
+STU0169,26,Female,B.Sc,Mechanical,5.53,2,1,56,84,,56,No
+STU0170,20,Male,B.Tech,Civil,7.8,0,0,53,87,1,141,No
+STU0171,22,Female,B.Sc,Mathematics,8.59,,3,61,70,0,92,Yes
+STU0172,24,Female,B.Tech,Electronics,7.89,0,1,66,79,0,36,No
+STU0173,24,Female,B.Tech,Mathematics,7.34,1,2,65,58,0,0,No
+STU0174,23,Female,BCA,Computer Science,6.81,1,1,70,67,0,72,Yes
+STU0175,23,Male,B.Sc,Civil,9.43,1,0,73,72,0,54,Yes
+STU0176,23,Male,B.Tech,Other,7.66,1,4,74,91,2,52,Yes
+STU0177,22,Female,B.Tech,Mechanical,8.64,0,2,81,63,2,6,No
+STU0178,23,Male,B.Tech,IT,8.25,2,4,60,60,1,60,Yes
+STU0179,24,Other,,Computer Science,7.55,0,0,49,,0,165,Yes
+STU0180,21,Female,MCA,Mathematics,5.85,1,2,53,63,0,125,Yes
+STU0181,26,Male,B.Sc,Mechanical,6.58,0,3,71,79,0,197,Yes
+STU0182,21,Male,MCA,Mechanical,6.44,1,3,47,89,0,57,Yes
+STU0183,25,Female,B.Tech,Mechanical,7.68,1,2,54,85,3,49,Yes
+STU0184,25,Male,B.Sc,Other,8.18,1,2,100,87,0,114,Yes
+STU0185,26,Female,B.Tech,,5.79,,,74,48,0,39,No
+STU0186,20,Female,B.Tech,Mechanical,6.45,0,1,47,80,0,16,Yes
+STU0187,26,Female,B.Tech,Mechanical,6.66,1,3,63,52,0,84,Yes
+STU0188,21,Male,MCA,Civil,5.94,2,1,43,75,1,68,No
+STU0189,21,Male,MCA,Mechanical,7.17,1,2,79,89,2,137,Yes
+STU0190,23,Male,B.Tech,Civil,8.82,2,0,89,67,0,77,Yes
+STU0191,24,Male,B.Sc,Civil,7.3,0,3,49,53,2,105,No
+STU0192,25,Female,B.Sc,Mechanical,7.81,1,3,69,78,0,23,Yes
+STU0193,22,,B.Tech,Mechanical,7.79,,2,83,80,0,0,No
+STU0194,22,Female,B.Tech,Mechanical,7.37,1,0,86,44,0,70,No
+STU0195,21,Male,B.Tech,IT,6.28,1,3,47,79,,19,Yes
+STU0196,23,Male,B.Tech,Mechanical,5.69,0,2,44,56,0,120,No
+STU0197,20,Male,B.Tech,,7.48,2,2,80,73,0,64,No
+STU0198,24,Female,B.Tech,Mathematics,7.56,1,1,69,71,0,35,No
+STU0199,21,Female,BCA,Electronics,7.02,0,2,43,89,0,28,No
+STU0200,20,Male,BCA,Mechanical,7.29,0,1,79,71,0,94,No
+STU0201,22,Male,B.Tech,Other,8.71,0,2,68,89,0,174,Yes
+STU0202,20,Female,B.Sc,Mathematics,7.9,0,2,67,61,0,43,No
+STU0203,26,Male,B.Tech,Electronics,6.53,0,4,75,70,0,54,No
+STU0204,24,Male,B.Tech,,7.13,1,3,,76,0,121,Yes
+STU0205,25,Other,BCA,Civil,7.61,2,1,64,61,2,89,No
+STU0206,24,Female,B.Tech,Mechanical,6.62,3,4,42,92,0,11,Yes
+STU0207,24,Male,M.Tech,Computer Science,7.63,0,1,69,,1,60,Yes
+STU0208,24,Female,B.Tech,Other,6.31,2,1,70,69,0,112,Yes
+STU0209,24,Male,M.Tech,Other,6.05,,2,45,58,0,109,No
+STU0210,23,Female,BCA,Mechanical,7.86,0,1,59,,0,28,No
+STU0211,25,Female,B.Tech,IT,7.38,1,1,49,52,0,51,Yes
+STU0212,21,Male,B.Tech,Mathematics,7.78,1,1,100,65,,177,No
+STU0213,22,Male,MCA,Mathematics,8.77,2,1,,36,1,74,Yes
+STU0214,23,Male,B.Tech,Mechanical,7.96,3,3,56,61,1,34,No
+STU0215,25,Female,B.Sc,Civil,5.16,2,3,70,74,,0,No
+STU0216,23,Male,MCA,Other,6.38,0,0,60,58,0,128,No
+STU0217,21,Male,BCA,Other,5.63,3,2,67,93,0,61,No
+STU0218,22,,B.Tech,Other,6.94,1,3,66,76,0,141,Yes
+STU0219,22,Female,B.Tech,Civil,6.28,1,3,63,25,0,22,No
+STU0220,20,Female,B.Tech,Electronics,7.95,2,4,,41,0,40,Yes
+STU0221,26,Female,BCA,Other,8.73,0,3,60,75,0,52,Yes
+STU0222,24,Female,B.Tech,Computer Science,6.51,3,0,52,73,0,,No
+STU0223,26,Other,B.Sc,Civil,7.22,1,3,63,74,0,74,Yes
+STU0224,26,Male,B.Sc,Other,6.85,2,3,50,45,0,143,No
+STU0225,20,Male,MCA,IT,6.78,1,3,48,76,0,105,Yes
+STU0226,24,Male,M.Tech,Civil,9.95,0,2,73,64,1,72,Yes
+STU0227,20,Female,MCA,IT,8.29,0,1,,67,0,125,Yes
+STU0228,21,Male,B.Sc,Civil,7.73,0,3,76,77,0,86,Yes
+STU0229,20,Female,B.Tech,IT,6.98,2,0,62,77,1,50,No
+STU0230,21,Male,MCA,Computer Science,6.77,0,3,67,71,0,113,Yes
+STU0231,22,,B.Sc,Mechanical,8.19,1,4,64,61,0,70,Yes
+STU0232,21,Male,B.Tech,,8.54,1,4,49,68,1,102,Yes
+STU0233,21,Female,B.Tech,,,1,1,78,60,0,84,Yes
+STU0234,23,Male,,Mathematics,5.84,0,3,63,65,2,,No
+STU0235,24,Male,B.Tech,Electronics,8.02,,1,74,,0,50,No
+STU0236,24,Male,B.Sc,Civil,8.77,3,2,88,80,0,54,Yes
+STU0237,20,Female,,,8.82,1,1,67,73,1,151,Yes
+STU0238,26,Female,BCA,IT,6.81,1,0,53,48,4,65,No
+STU0239,22,Other,BCA,Mathematics,7.53,0,2,,,0,163,Yes
+STU0240,25,,MCA,IT,7.53,1,3,61,55,0,0,Yes
+STU0241,23,,M.Tech,Computer Science,8.01,2,2,,56,0,29,No
+STU0242,25,Male,B.Tech,IT,8.37,1,3,76,65,0,52,Yes
+STU0243,25,Male,B.Tech,Computer Science,9.05,1,,64,,1,120,Yes
+STU0244,21,Female,BCA,Electronics,7.49,1,2,69,82,0,0,No
+STU0245,22,Male,MCA,Mathematics,7.92,1,2,74,80,0,68,No
+STU0246,25,Male,B.Tech,Other,8.09,1,4,62,84,0,19,No
+STU0247,21,Male,B.Tech,Other,,2,1,41,44,0,2,Yes
+STU0248,26,Male,BCA,Computer Science,6.74,2,3,69,49,0,61,Yes
+STU0249,20,Female,B.Tech,Mathematics,,2,2,100,60,0,75,Yes
+STU0250,21,Female,B.Tech,Electronics,6.83,,1,54,75,0,94,No
+STU0251,22,Female,B.Sc,Electronics,8.58,,2,98,71,3,72,Yes
+STU0252,26,Female,B.Sc,,7.3,1,,51,63,3,,No
+STU0253,26,Male,B.Tech,Computer Science,6.98,2,2,51,81,0,75,Yes
+STU0254,20,Female,B.Tech,Mechanical,6.5,2,3,68,61,0,48,Yes
+STU0255,24,Male,B.Tech,Electronics,7.78,1,,86,69,2,96,No
+STU0256,26,Female,MCA,,6.42,1,1,77,63,2,63,No
+STU0257,26,Male,B.Sc,Mathematics,5,0,3,76,81,0,54,No
+STU0258,26,Male,BCA,Mathematics,5.06,1,2,,43,0,0,No
+STU0259,26,Female,B.Tech,Civil,7.17,2,1,56,80,2,85,Yes
+STU0260,21,,B.Tech,Mechanical,6.86,2,1,,41,0,85,Yes
+STU0261,20,Male,B.Tech,Mathematics,8.17,2,3,60,83,0,35,Yes
+STU0262,25,Female,B.Tech,Mechanical,7.52,1,3,78,85,0,24,No
+STU0263,22,Female,B.Tech,,8.37,3,3,98,58,3,103,No
+STU0264,23,Male,B.Tech,,8.63,1,2,,81,0,63,Yes
+STU0265,24,Other,B.Tech,Other,8.31,2,2,73,62,1,55,Yes
+STU0266,25,Female,B.Tech,Electronics,6.9,0,3,60,61,0,87,No
+STU0267,22,Male,BCA,IT,7.52,1,3,67,69,0,108,Yes
+STU0268,26,Male,B.Tech,Computer Science,9.11,0,0,77,55,,49,Yes
+STU0269,23,Female,B.Tech,Civil,9.11,2,4,75,75,1,26,Yes
+STU0270,20,Female,B.Tech,Civil,6.29,1,2,80,70,0,84,Yes
+STU0271,20,Male,,IT,7.19,0,,81,77,0,90,Yes
+STU0272,26,Male,BCA,Mechanical,6.05,0,3,77,51,0,75,Yes
+STU0273,26,Female,B.Tech,Civil,,1,1,71,66,0,49,No
+STU0274,23,Female,B.Tech,IT,8.39,1,,74,78,0,68,Yes
+STU0275,23,Female,B.Tech,Mathematics,7.15,0,0,31,74,,41,Yes
+STU0276,21,Male,B.Sc,Mechanical,6.92,1,3,55,69,1,98,No
+STU0277,25,Male,B.Sc,Mathematics,7.18,2,3,65,62,0,98,Yes
+STU0278,23,,MCA,Civil,6.32,3,3,56,,0,159,Yes
+STU0279,22,Other,B.Sc,IT,7.53,0,2,59,66,1,,No
+STU0280,20,Female,B.Tech,,8.59,1,4,77,77,0,105,Yes
+STU0281,20,Male,B.Tech,Other,7.3,1,1,39,,0,82,Yes
+STU0282,22,Female,B.Tech,Electronics,7.62,0,4,68,49,0,85,No
+STU0283,26,Female,B.Tech,Electronics,7.74,1,2,55,50,4,26,No
+STU0284,26,Male,B.Tech,Other,,1,2,,,0,111,No
+STU0285,26,Male,BCA,Other,7.97,1,2,76,39,2,124,No
+STU0286,21,Female,M.Tech,Other,7.12,1,4,58,70,1,70,Yes
+STU0287,24,Male,BCA,IT,8.01,0,3,65,62,0,,Yes
+STU0288,23,Male,B.Tech,Mechanical,7.61,3,2,71,69,0,0,Yes
+STU0289,21,Female,BCA,,7.01,0,2,74,88,0,136,Yes
+STU0290,22,Male,B.Sc,Mechanical,9.28,0,1,86,100,0,109,Yes
+STU0291,24,Female,B.Tech,,8.97,1,3,76,30,0,63,Yes
+STU0292,24,Male,MCA,Electronics,8.33,0,3,,49,3,95,Yes
+STU0293,24,Male,B.Tech,Computer Science,7.43,1,3,40,,1,119,No
+STU0294,21,Other,MCA,Civil,7.47,2,2,89,41,2,,No
+STU0295,21,Female,BCA,Civil,8.11,,0,56,67,1,66,No
+STU0296,26,Male,B.Tech,Mathematics,7.01,1,2,74,60,1,71,Yes
+STU0297,20,Male,B.Sc,Civil,7.22,1,0,63,64,0,135,Yes
+STU0298,20,Male,B.Tech,Computer Science,,1,,76,42,0,7,No
+STU0299,22,Male,B.Sc,Computer Science,7.3,,2,77,,0,60,Yes
+STU0300,20,Male,BCA,Electronics,8.14,2,,,69,0,63,Yes
+STU0301,25,Female,B.Sc,Civil,7.45,1,4,83,72,3,,No
+STU0302,22,Male,B.Tech,Other,7.93,0,2,66,66,1,130,No
+STU0303,21,Male,B.Tech,Civil,6.49,,4,61,81,3,112,No
+STU0304,22,Male,BCA,Computer Science,5.79,1,2,,63,1,82,No
+STU0305,21,Male,B.Tech,IT,8.06,2,2,69,45,1,160,No
+STU0306,20,Other,B.Tech,Other,,0,1,73,71,0,76,No
+STU0307,22,Female,B.Tech,Computer Science,8.19,1,,77,53,0,66,No
+STU0308,26,Male,BCA,Mathematics,6.89,1,2,,,1,101,Yes
+STU0309,22,Female,B.Sc,Civil,5.98,2,3,41,68,0,90,Yes
+STU0310,25,Male,B.Sc,Electronics,,1,5,64,92,0,131,Yes
+STU0311,26,Male,MCA,Computer Science,5.57,2,1,50,80,0,37,No
+STU0312,21,Female,B.Tech,IT,6.78,1,3,62,73,0,119,No
+STU0313,22,Female,B.Tech,Mathematics,8.05,0,4,56,68,0,34,Yes
+STU0314,24,Male,B.Sc,Electronics,7.22,3,2,53,77,0,134,Yes
+STU0315,20,Female,B.Tech,IT,,0,3,64,61,0,108,Yes
+STU0316,20,Female,B.Sc,Computer Science,7.36,0,0,84,90,0,85,Yes
+STU0317,22,Male,BCA,Electronics,5.95,1,2,60,93,2,186,No
+STU0318,20,Female,MCA,Mathematics,7.6,3,5,53,81,0,40,Yes
+STU0319,22,Male,B.Tech,Other,5.68,,1,51,80,0,62,No
+STU0320,21,Male,B.Tech,IT,8.58,2,1,100,53,1,23,Yes
+STU0321,20,Male,B.Tech,Mathematics,,2,2,76,48,0,146,No
+STU0322,20,Male,BCA,Mathematics,9.05,2,0,97,66,0,51,Yes
+STU0323,25,Female,B.Tech,Other,6.99,1,3,65,25,0,50,No
+STU0324,23,Female,B.Tech,Electronics,6.04,0,2,55,84,3,60,No
+STU0325,26,Female,M.Tech,Computer Science,7.53,1,0,59,71,0,87,No
+STU0326,22,Male,MCA,IT,7.82,1,1,87,54,0,59,No
+STU0327,24,Male,B.Tech,Electronics,5.57,0,2,55,70,1,147,No
+STU0328,24,Male,B.Tech,Computer Science,6.81,0,2,36,43,0,63,No
+STU0329,26,Male,B.Sc,Electronics,8.58,1,3,95,,0,90,Yes
+STU0330,23,Female,B.Sc,IT,5.8,0,1,74,65,0,0,No
+STU0331,26,Female,B.Tech,Mathematics,8.31,3,4,52,93,0,104,Yes
+STU0332,25,Male,B.Tech,IT,7.84,2,4,82,92,2,94,No
+STU0333,20,Female,B.Tech,,6.43,1,0,83,63,1,,No
+STU0334,23,Female,B.Tech,IT,7.0,3,2,69,70,0,14,Yes
+STU0335,20,Male,B.Sc,Computer Science,8.11,2,3,61,48,0,134,Yes
+STU0336,24,Male,B.Tech,Mechanical,8.5,3,0,81,82,,108,Yes
+STU0337,20,Male,B.Sc,Civil,7.69,2,,79,77,0,54,Yes
+STU0338,21,Male,B.Sc,Civil,7.7,2,2,82,98,0,,Yes
+STU0339,20,Female,B.Tech,Civil,9.44,0,4,96,59,1,42,Yes
+STU0340,24,Male,B.Tech,,7.67,2,4,,61,0,117,No
+STU0341,25,Male,B.Sc,Mathematics,6.72,1,4,61,60,0,22,Yes
+STU0342,25,Female,B.Tech,Civil,6.65,1,3,70,42,0,72,No
+STU0343,20,Female,BCA,Civil,8.27,1,3,75,93,0,56,Yes
+STU0344,24,Male,B.Tech,Mechanical,7.02,1,2,58,70,2,103,No
+STU0345,20,Female,BCA,Other,8.36,0,2,69,62,3,36,No
+STU0346,22,Female,MCA,IT,6.34,3,4,59,80,0,15,Yes
+STU0347,20,Male,,,8.74,0,1,65,61,1,79,No
+STU0348,22,Male,B.Sc,Mechanical,6.37,3,2,37,57,0,107,Yes
+STU0349,20,Male,BCA,Civil,5.86,3,2,,72,0,130,Yes
+STU0350,22,Female,M.Tech,Computer Science,6.89,1,2,80,55,0,69,No
+STU0351,25,Male,B.Tech,Civil,7.75,1,2,33,64,0,142,No
+STU0352,26,Female,B.Tech,Computer Science,8.73,1,1,93,86,3,37,Yes
+STU0353,23,Male,B.Sc,Other,9.28,2,1,51,72,2,68,No
+STU0354,23,Male,B.Tech,Mathematics,,1,0,42,68,0,118,No
+STU0355,24,Male,BCA,Civil,5,3,1,28,61,2,43,No
+STU0356,22,Female,B.Tech,Electronics,5.03,1,3,39,56,2,0,No
+STU0357,23,Female,B.Tech,IT,8.81,1,4,74,100,0,96,Yes
+STU0358,22,Male,B.Sc,IT,6.95,0,1,79,,2,37,No
+STU0359,23,Male,B.Tech,Other,7.59,1,2,73,,0,44,No
+STU0360,22,Male,BCA,Electronics,7.72,1,2,60,68,0,107,Yes
+STU0361,21,Female,BCA,Mathematics,7.35,,5,100,74,0,86,Yes
+STU0362,22,Male,M.Tech,Other,7.72,1,1,25,71,1,79,No
+STU0363,24,Male,MCA,Civil,7.19,1,3,66,95,0,61,Yes
+STU0364,22,Female,B.Tech,Computer Science,6.07,0,5,90,87,0,68,Yes
+STU0365,20,Female,B.Tech,Mechanical,9.0,2,3,60,,0,50,No
+STU0366,25,Male,B.Tech,,8.47,0,1,59,67,2,,Yes
+STU0367,23,Male,B.Sc,Computer Science,6.25,0,2,65,86,0,151,No
+STU0368,21,Male,B.Tech,Mechanical,6.41,1,3,46,85,1,89,No
+STU0369,24,Female,MCA,Mathematics,5.52,2,2,44,54,0,95,Yes
+STU0370,24,Male,B.Tech,IT,7.8,0,2,58,93,1,163,Yes
+STU0371,23,Female,MCA,Mechanical,5.92,0,3,60,47,3,47,No
+STU0372,25,Male,B.Sc,Civil,6.23,1,0,49,61,0,118,No
+STU0373,22,Female,B.Sc,Civil,,0,1,65,59,0,96,No
+STU0374,26,Male,B.Tech,IT,6.6,2,2,71,66,3,24,No
+STU0375,24,Female,B.Sc,Mechanical,7.25,0,3,70,64,0,32,No
+STU0376,25,Female,,Computer Science,6.55,0,3,67,47,0,0,No
+STU0377,23,Female,B.Tech,Electronics,6.12,,3,63,,0,17,Yes
+STU0378,25,Male,B.Sc,Mathematics,7.76,0,3,62,61,0,110,Yes
+STU0379,20,Male,B.Tech,Civil,7.38,2,4,88,,0,81,Yes
+STU0380,20,Male,B.Sc,Mathematics,7.97,1,1,,80,0,138,Yes
+STU0381,22,Female,B.Tech,Computer Science,6.01,2,2,75,69,0,44,No
+STU0382,22,Male,B.Tech,Mechanical,7.01,0,4,63,88,1,23,No
+STU0383,20,Female,B.Tech,Other,8.39,1,4,,,0,90,Yes
+STU0384,20,Female,BCA,Civil,6.2,0,3,53,37,0,171,Yes
+STU0385,20,Female,B.Tech,IT,6.26,1,3,72,66,0,164,No
+STU0386,26,Male,B.Tech,Mathematics,7.7,2,,58,71,0,,Yes
+STU0387,22,Male,B.Sc,IT,8.02,1,2,46,53,2,0,No
+STU0388,24,Female,B.Tech,Other,7.04,1,4,58,52,0,159,No
+STU0389,23,Male,B.Sc,Computer Science,7.26,1,1,65,89,3,0,No
+STU0390,26,Female,BCA,Computer Science,8.14,1,0,53,,2,76,No
+STU0391,21,Male,B.Tech,Electronics,7.41,1,3,58,65,0,63,Yes
+STU0392,20,Female,B.Tech,Computer Science,6.77,1,2,84,49,0,147,No
+STU0393,24,Male,BCA,IT,6.26,2,3,58,62,0,103,No
+STU0394,25,Female,B.Tech,Electronics,7.92,1,2,75,86,0,114,Yes
+STU0395,26,Female,B.Sc,Civil,6.2,1,3,74,100,0,94,Yes
+STU0396,20,Male,BCA,Other,7.92,2,3,71,29,1,,No
+STU0397,22,Female,BCA,Electronics,7.2,1,1,67,77,0,31,Yes
+STU0398,25,Male,BCA,IT,8.65,0,1,74,83,0,94,Yes
+STU0399,26,Female,B.Tech,Mathematics,8.34,0,3,72,66,0,,Yes
+STU0400,23,Male,B.Tech,Mechanical,6.64,2,0,45,52,1,85,Yes
+STU0401,24,Female,BCA,Computer Science,,0,1,49,67,4,,No
+STU0402,22,Male,B.Sc,Computer Science,5.4,1,0,59,62,2,39,No
+STU0403,25,Male,B.Tech,Electronics,8.22,2,3,47,72,0,0,No
+STU0404,20,Female,B.Tech,Civil,7.02,1,1,74,56,1,50,No
+STU0405,24,Male,MCA,Computer Science,8.11,,0,68,57,2,73,No
+STU0406,22,Female,MCA,Civil,7.97,0,4,75,55,3,28,No
+STU0407,24,Female,MCA,Computer Science,6.18,1,1,50,78,0,177,No
+STU0408,22,Male,B.Tech,Civil,7.26,2,3,44,53,0,,Yes
+STU0409,25,Female,BCA,Computer Science,7.97,,,69,35,0,51,No
+STU0410,24,Female,B.Tech,,7.89,2,2,70,79,0,147,No
+STU0411,20,Male,B.Tech,IT,8.75,0,2,66,48,3,61,No
+STU0412,21,Male,B.Tech,Mechanical,6.3,2,1,71,98,0,111,No
+STU0413,20,Male,B.Sc,Mechanical,5.92,0,2,67,50,0,80,No
+STU0414,23,Male,BCA,Computer Science,8.87,1,3,82,55,0,66,Yes
+STU0415,20,Female,B.Sc,Other,8.52,2,2,76,50,0,72,Yes
+STU0416,21,Female,B.Sc,Civil,6.47,2,0,42,88,0,54,No
+STU0417,21,Male,BCA,Other,8.15,0,4,82,50,0,0,Yes
+STU0418,23,Male,MCA,Civil,8.55,1,1,86,63,0,,Yes
+STU0419,23,Female,BCA,Mechanical,5.3,1,3,46,77,0,,Yes
+STU0420,20,Male,B.Tech,Mathematics,6.19,0,1,85,84,0,74,Yes
+STU0421,21,Male,,Electronics,7.28,2,2,57,,0,71,Yes
+STU0422,22,Male,BCA,IT,6.7,2,1,63,51,2,30,No
+STU0423,24,Female,B.Tech,IT,8.38,1,3,99,75,0,,Yes
+STU0424,25,Female,B.Tech,Civil,8.71,3,1,78,73,0,,Yes
+STU0425,21,Female,BCA,Mechanical,5.79,0,2,61,77,,,Yes
+STU0426,24,Male,MCA,Civil,8.11,3,5,79,46,0,97,Yes
+STU0427,26,Female,MCA,Civil,8.31,0,3,74,70,1,32,No
+STU0428,25,Female,B.Sc,Civil,8.48,1,2,64,51,0,127,Yes
+STU0429,26,Male,B.Tech,IT,7.77,2,3,74,60,0,117,Yes
+STU0430,23,Female,B.Tech,IT,8.14,0,0,75,95,0,2,Yes
+STU0431,20,Male,B.Tech,Mathematics,7.57,0,3,55,63,2,33,No
+STU0432,23,Female,B.Sc,Mathematics,7.14,1,1,57,83,0,121,Yes
+STU0433,22,Male,B.Tech,Other,7.42,0,5,60,73,0,,Yes
+STU0434,24,Male,,Mathematics,6.16,0,3,54,59,2,122,No
+STU0435,24,Female,B.Tech,Electronics,7.31,1,2,67,29,0,161,No
+STU0436,23,Female,B.Tech,Civil,7.5,1,4,93,56,0,101,Yes
+STU0437,21,Male,MCA,Civil,,0,5,54,72,0,70,No
+STU0438,20,Female,BCA,Mechanical,6.95,1,4,50,,0,22,No
+STU0439,26,Male,B.Sc,Civil,7.11,0,2,64,59,0,49,No
+STU0440,23,Female,M.Tech,Mechanical,6.71,1,2,38,57,0,97,No
+STU0441,26,Female,B.Tech,Mathematics,8.58,1,3,,74,0,66,Yes
+STU0442,25,Female,B.Tech,IT,6.2,2,4,30,,1,,No
+STU0443,25,Female,B.Sc,Mathematics,6.78,1,0,38,99,1,93,No
+STU0444,24,Male,B.Tech,IT,8.58,,,47,60,0,138,Yes
+STU0445,22,Female,B.Tech,Mechanical,8.99,1,0,,57,1,33,No
+STU0446,23,Female,B.Tech,Other,6.42,2,2,75,91,0,72,Yes
+STU0447,24,Female,B.Tech,Other,7.53,1,1,82,93,0,0,Yes
+STU0448,26,Male,B.Sc,Mathematics,8.41,1,3,69,82,3,,Yes
+STU0449,24,Female,MCA,,7.75,1,5,67,68,0,94,Yes
+STU0450,25,Female,B.Tech,Civil,7.15,0,4,55,56,0,42,Yes
+STU0451,22,Male,M.Tech,Other,7.11,1,3,,46,0,59,No
+STU0452,26,,B.Tech,IT,6.82,0,1,54,76,4,48,Yes
+STU0453,20,Female,B.Tech,Mathematics,6.85,1,2,65,54,2,100,No
+STU0454,23,Female,B.Sc,Mathematics,5.97,3,4,61,62,1,67,No
+STU0455,26,Male,BCA,Civil,5.07,1,2,49,83,0,18,No
+STU0456,25,Female,BCA,Other,7.29,1,2,40,56,0,112,Yes
+STU0457,24,Male,B.Tech,Civil,7.94,3,2,81,,0,85,Yes
+STU0458,24,Male,BCA,Other,7.89,0,3,70,60,0,36,No
+STU0459,23,Female,BCA,Electronics,7.54,2,5,67,63,,125,Yes
+STU0460,25,Male,B.Tech,Mathematics,6.91,2,0,44,51,0,105,No
+STU0461,21,Female,B.Tech,Mechanical,7.02,0,,80,52,2,9,No
+STU0462,20,Female,B.Tech,Computer Science,,0,0,44,76,1,95,No
+STU0463,25,Female,B.Sc,Electronics,5.69,1,5,64,81,1,55,No
+STU0464,22,Male,B.Tech,Electronics,6.93,1,4,87,53,1,79,No
+STU0465,25,Female,B.Tech,Civil,7.17,1,1,64,98,0,29,Yes
+STU0466,21,Female,BCA,Computer Science,8.69,2,1,100,81,0,86,Yes
+STU0467,25,Female,B.Sc,Electronics,7.05,0,,64,69,0,,No
+STU0468,21,Female,M.Tech,Mathematics,,0,3,65,,0,97,Yes
+STU0469,26,Female,B.Sc,Electronics,6.17,0,1,78,54,0,51,No
+STU0470,26,Male,B.Tech,Mechanical,6.6,1,1,63,68,0,41,No
+STU0471,26,Female,MCA,Other,9.07,1,1,58,71,0,66,Yes
+STU0472,20,Female,BCA,Computer Science,5.79,1,3,57,60,0,56,Yes
+STU0473,21,Female,BCA,IT,8.03,0,2,82,80,0,60,Yes
+STU0474,20,Female,BCA,IT,6.91,0,3,,71,0,59,No
+STU0475,25,Female,B.Tech,IT,,2,1,61,85,0,186,Yes
+STU0476,23,Female,B.Tech,Electronics,7.43,0,0,,69,0,55,No
+STU0477,25,Female,B.Tech,Electronics,7.78,1,4,72,59,2,106,No
+STU0478,23,Male,BCA,IT,7.38,1,4,84,,0,29,No
+STU0479,21,Male,BCA,Civil,9.38,2,2,74,49,0,137,Yes
+STU0480,24,Female,B.Tech,Mathematics,8.03,2,0,70,62,1,26,No
+STU0481,24,Male,B.Sc,Civil,5.94,,,55,87,0,67,No
+STU0482,20,Male,B.Tech,Electronics,6.19,1,2,68,71,0,45,No
+STU0483,21,Female,B.Tech,Computer Science,7.45,1,2,45,74,2,88,No
+STU0484,21,Male,B.Tech,Electronics,8.28,0,1,58,70,0,106,Yes
+STU0485,23,Female,BCA,IT,9.19,1,2,68,51,,68,Yes
+STU0486,26,Male,B.Sc,Computer Science,5,0,1,56,84,0,83,No
+STU0487,21,Male,B.Tech,Civil,6.44,1,1,59,65,0,113,No
+STU0488,22,Male,B.Tech,IT,6.65,3,0,55,63,0,114,No
+STU0489,22,Male,M.Tech,Computer Science,6.14,2,3,68,66,0,8,Yes
+STU0490,24,Male,B.Tech,IT,7.74,0,3,68,,0,161,Yes
+STU0491,20,Female,B.Sc,Civil,8.6,,2,,57,0,90,No
+STU0492,21,Male,BCA,,6.87,2,0,67,86,1,116,Yes
+STU0493,25,Male,B.Sc,Mechanical,6.14,1,1,38,,0,94,No
+STU0494,21,Male,M.Tech,,6.76,0,2,80,84,2,43,No
+STU0495,25,Male,BCA,Electronics,8.12,0,1,59,76,0,77,Yes
+STU0496,20,Male,B.Tech,Mathematics,7.25,1,2,54,55,1,74,No
+STU0497,20,Male,BCA,Civil,6.54,1,1,78,51,1,,No
+STU0498,26,Male,B.Tech,Computer Science,8.13,0,3,55,65,1,110,Yes
+STU0499,20,Male,BCA,Other,7.36,0,2,60,73,0,103,No
+STU0500,26,Female,B.Sc,Mathematics,7.94,0,0,70,77,0,4,Yes
+STU0501,24,Male,B.Tech,Electronics,8.28,2,0,85,59,,9,Yes
+STU0502,21,Male,B.Sc,,7.34,0,2,58,74,0,12,No
+STU0503,21,Female,B.Tech,IT,5.87,2,3,68,72,0,114,Yes
+STU0504,22,,BCA,Computer Science,7.41,2,1,71,68,3,87,No
+STU0505,25,Female,B.Tech,,6.81,,2,52,37,0,104,No
+STU0506,25,Male,B.Tech,Civil,,0,3,81,72,1,129,No
+STU0507,20,Male,B.Sc,Other,5.79,1,1,25,,3,63,No
+STU0508,24,Female,B.Tech,Mathematics,5.74,1,2,62,66,,,No
+STU0509,24,Female,MCA,Electronics,6.99,,2,,82,1,182,No
+STU0510,24,Male,B.Sc,Mechanical,7.17,0,3,60,33,0,112,Yes
+STU0511,24,Male,B.Tech,Computer Science,9.22,,4,82,75,1,0,Yes
+STU0512,24,Female,B.Sc,Other,6.29,1,3,67,60,1,114,No
+STU0513,24,Male,BCA,Computer Science,7.45,2,2,86,55,0,126,Yes
+STU0514,24,Male,MCA,Mathematics,,1,1,73,54,0,95,Yes
+STU0515,20,Male,B.Sc,Civil,6.09,0,3,74,68,0,22,No
+STU0516,25,Female,BCA,Mathematics,,0,2,45,52,0,67,No
+STU0517,25,Other,MCA,IT,8.27,1,4,60,77,0,102,Yes
+STU0518,20,Male,BCA,Electronics,8.65,1,,73,63,0,43,Yes
+STU0519,22,Other,B.Sc,Mathematics,8.55,2,1,96,55,0,26,Yes
+STU0520,20,Female,B.Tech,Civil,8.17,2,2,69,83,,0,No
+STU0521,21,Male,BCA,Electronics,7.48,,2,64,69,0,124,No
+STU0522,22,Male,B.Tech,Other,,1,1,63,92,0,25,Yes
+STU0523,26,Male,MCA,Civil,7.77,0,3,83,52,2,,No
+STU0524,22,Male,B.Tech,IT,7.71,1,0,84,79,4,121,No
+STU0525,25,Female,B.Tech,Mechanical,7.17,0,0,47,54,0,2,No
+STU0526,22,Female,B.Sc,,7.72,0,1,95,40,3,65,No
+STU0527,25,Male,MCA,Computer Science,7.69,1,4,69,75,0,13,Yes
+STU0528,21,Female,B.Tech,Electronics,,3,2,57,,0,46,No
+STU0529,23,Female,BCA,IT,7.52,1,2,55,69,0,55,No
+STU0530,20,Female,M.Tech,Computer Science,,0,1,47,52,2,108,Yes
+STU0531,23,Male,B.Tech,Mathematics,7.73,2,3,66,90,0,84,Yes
+STU0532,21,Male,B.Tech,Electronics,6.12,2,3,72,74,1,91,No
+STU0533,25,Male,B.Tech,IT,7.84,0,1,77,,1,,Yes
+STU0534,22,Male,MCA,Civil,6.6,0,1,41,,2,92,No
+STU0535,21,Male,MCA,Civil,,0,5,67,86,0,119,Yes
+STU0536,23,Female,MCA,IT,7.67,0,4,,,0,132,Yes
+STU0537,23,Female,B.Tech,IT,6.93,0,0,72,98,0,45,Yes
+STU0538,26,Female,B.Sc,IT,7.63,0,0,54,71,0,80,No
+STU0539,26,Male,B.Tech,Civil,6.72,0,1,74,65,0,77,No
+STU0540,26,Female,BCA,Electronics,8.0,1,2,79,52,0,122,Yes
+STU0541,26,Female,BCA,Mechanical,8.98,2,1,,46,0,137,Yes
+STU0542,23,Female,MCA,Computer Science,,0,1,70,48,,102,Yes
+STU0543,22,Male,BCA,Mathematics,6.2,0,0,58,69,0,61,No
+STU0544,22,Female,MCA,Mechanical,7.49,3,0,45,46,0,,No
+STU0545,21,,M.Tech,Computer Science,7.37,0,3,52,62,1,140,Yes
+STU0546,24,Other,,Electronics,7.89,2,3,65,54,3,98,No
+STU0547,24,Female,MCA,Computer Science,8.76,1,1,80,71,0,96,Yes
+STU0548,26,,B.Tech,IT,5.46,2,2,70,81,0,119,Yes
+STU0549,22,Female,B.Tech,Mechanical,8.52,0,5,50,,0,65,No
+STU0550,26,Female,BCA,Civil,5.72,0,3,46,83,0,162,Yes
+STU0551,24,Male,B.Tech,Mathematics,7.51,,4,66,58,1,41,Yes
+STU0552,20,Female,B.Sc,Civil,8.98,1,2,68,80,0,68,Yes
+STU0553,25,Female,B.Sc,Mechanical,8.81,0,1,100,96,,7,No
+STU0554,24,Male,MCA,Civil,7.26,2,2,28,59,0,20,Yes
+STU0555,24,Female,B.Sc,Mathematics,,1,5,67,54,0,54,Yes
+STU0556,20,Male,B.Tech,IT,8.51,0,3,74,60,1,92,Yes
+STU0557,21,Female,B.Tech,Mechanical,,0,2,72,60,3,115,No
+STU0558,26,Female,B.Tech,Other,,1,2,100,66,0,,Yes
+STU0559,25,Female,B.Tech,IT,,1,4,72,65,1,142,No
+STU0560,26,Female,BCA,IT,5.96,0,2,77,87,1,126,No
+STU0561,25,Female,B.Sc,Civil,6.88,2,5,66,68,1,76,Yes
+STU0562,25,Female,B.Sc,IT,7.36,2,1,50,75,0,69,Yes
+STU0563,20,Female,B.Tech,Computer Science,6.38,1,2,62,,1,,No
+STU0564,26,Male,B.Sc,IT,7.0,0,3,46,48,0,97,Yes
+STU0565,20,Female,B.Tech,Civil,5,1,1,71,,2,69,No
+STU0566,22,Male,,Civil,,1,2,72,57,,145,No
+STU0567,25,Female,B.Sc,Mathematics,8.87,3,1,53,67,,64,Yes
+STU0568,22,Female,MCA,Electronics,6.96,1,3,56,,,107,No
+STU0569,21,Female,MCA,Electronics,8.46,,4,66,55,0,35,Yes
+STU0570,21,Female,B.Tech,Mathematics,8.79,0,1,70,34,0,90,No
+STU0571,26,Female,B.Sc,Other,6.4,1,2,,66,3,75,No
+STU0572,24,Male,MCA,Mechanical,8.01,2,1,75,89,1,9,No
+STU0573,20,Male,BCA,IT,6.19,1,0,50,64,1,108,No
+STU0574,21,Female,B.Tech,Mathematics,6.55,0,1,100,51,0,118,No
+STU0575,21,Female,MCA,Other,5,1,1,77,48,0,65,No
+STU0576,26,Female,BCA,Computer Science,7.99,1,0,75,65,0,77,Yes
+STU0577,22,Female,BCA,,7.64,0,1,,,1,114,No
+STU0578,23,Male,B.Tech,Mathematics,6.69,1,3,70,37,1,,No
+STU0579,20,Other,BCA,Electronics,,3,5,58,70,1,19,Yes
+STU0580,23,Female,B.Tech,Other,5.45,0,1,50,59,0,97,No
+STU0581,22,Male,B.Tech,Mechanical,,2,4,75,71,0,51,No
+STU0582,25,Male,B.Tech,Mathematics,7.42,0,3,74,65,0,3,No
+STU0583,21,Female,M.Tech,,8.65,2,2,70,57,0,,Yes
+STU0584,21,Female,BCA,IT,8.49,0,1,65,80,3,39,No
+STU0585,26,Male,B.Sc,Mathematics,8.08,1,1,51,76,0,127,Yes
+STU0586,25,Male,B.Tech,Computer Science,6.79,1,2,55,55,4,19,No
+STU0587,23,Male,B.Sc,Electronics,6.06,1,0,62,75,1,4,No
+STU0588,25,Male,B.Tech,IT,7.63,0,2,81,80,2,50,No
+STU0589,20,Female,BCA,Other,7.27,3,5,41,96,,72,Yes
+STU0590,23,Male,B.Tech,Mechanical,8.06,0,2,82,64,0,50,Yes
+STU0591,21,Male,B.Tech,Mathematics,7.25,0,1,70,55,1,110,No
+STU0592,25,Female,BCA,Mathematics,5,1,3,34,65,0,92,No
+STU0593,20,Male,B.Tech,Other,7.07,0,4,84,42,0,119,No
+STU0594,20,,B.Sc,Mathematics,8.12,1,0,96,81,0,106,Yes
+STU0595,20,Male,B.Tech,Other,8.58,1,2,81,70,0,102,Yes
+STU0596,25,Male,B.Tech,,7.64,0,3,,78,0,73,No
+STU0597,26,Male,B.Tech,Mechanical,7.63,0,5,76,81,0,23,No
+STU0598,25,Male,B.Tech,Civil,8.66,1,2,87,,0,29,Yes
+STU0599,21,Female,B.Tech,Computer Science,5.32,1,0,,73,0,,No
+STU0600,20,Female,BCA,Mechanical,7.66,2,3,75,63,1,113,Yes
+STU0601,25,Male,B.Sc,IT,6.58,2,4,78,86,0,116,No
+STU0602,24,Male,B.Tech,Computer Science,6.87,0,1,51,,0,73,No
+STU0603,26,Female,BCA,Mechanical,6.5,1,0,57,63,1,7,No
+STU0604,23,Male,B.Tech,Computer Science,7.45,3,,81,98,0,145,Yes
+STU0605,24,Male,MCA,Mathematics,7.49,1,3,60,77,0,130,Yes
+STU0606,26,Male,MCA,Electronics,8.67,1,,64,65,0,72,Yes
+STU0607,20,Male,BCA,Civil,,3,5,85,52,3,75,Yes
+STU0608,25,Male,BCA,Mathematics,6.49,1,2,50,42,1,137,No
+STU0609,26,Female,B.Sc,Mechanical,6.42,0,3,,80,0,,Yes
+STU0610,21,Female,B.Sc,IT,7.9,2,2,88,70,0,,Yes
+STU0611,20,Female,BCA,Mechanical,8.12,0,3,69,79,0,160,Yes
+STU0612,25,Female,B.Tech,Civil,6.8,0,1,63,61,0,105,No
+STU0613,26,Other,BCA,Computer Science,5.82,1,2,64,59,0,121,Yes
+STU0614,22,Male,MCA,Electronics,,2,2,63,93,0,68,No
+STU0615,26,Male,B.Sc,Civil,6.55,1,1,57,58,0,89,No
+STU0616,20,Female,B.Sc,Civil,7.91,1,,60,,0,52,Yes
+STU0617,24,Female,B.Sc,Electronics,7.17,0,2,62,71,0,149,No
+STU0618,22,Female,B.Tech,Mathematics,6.46,1,2,52,,4,,No
+STU0619,20,Female,B.Sc,Computer Science,6.77,1,1,69,93,0,61,No
+STU0620,22,Male,B.Tech,IT,,2,1,36,67,2,66,No
+STU0621,25,Female,MCA,,8.36,1,4,74,46,0,18,Yes
+STU0622,23,Other,MCA,Mechanical,5.7,1,2,39,90,1,31,Yes
+STU0623,23,Male,BCA,Mechanical,8.44,1,3,33,56,0,,Yes
+STU0624,23,Male,BCA,Other,8.54,1,4,49,,0,130,No
+STU0625,23,Male,B.Tech,,,1,2,75,77,1,66,Yes
+STU0626,20,Female,B.Tech,Mathematics,7.04,0,2,62,55,0,37,Yes
+STU0627,22,Male,B.Tech,Electronics,6.91,1,2,56,65,0,138,No
+STU0628,26,Male,B.Tech,Computer Science,8.43,1,2,99,74,0,115,Yes
+STU0629,23,Male,B.Sc,Other,6.13,3,1,42,82,1,127,No
+STU0630,23,Male,B.Tech,Mechanical,5.66,0,2,63,48,3,139,No
+STU0631,24,Male,MCA,Mechanical,8.98,0,2,83,83,0,78,No
+STU0632,24,Female,B.Tech,IT,6.1,2,1,51,69,0,112,No
+STU0633,20,Female,B.Tech,Electronics,6.77,0,5,34,65,3,100,No
+STU0634,20,Male,B.Sc,Other,7.1,1,3,,64,1,151,No
+STU0635,20,Female,M.Tech,Other,8.56,2,3,68,70,0,54,Yes
+STU0636,24,Male,B.Tech,Computer Science,,0,1,68,41,0,14,No
+STU0637,22,Female,B.Tech,IT,6.73,2,0,47,,0,168,No
+STU0638,20,Female,B.Sc,Mathematics,6.73,2,2,55,,2,162,Yes
+STU0639,24,Female,B.Sc,Other,7.33,1,2,68,56,2,44,No
+STU0640,22,Female,,Civil,,0,2,44,50,0,6,No
+STU0641,21,Male,B.Sc,Mechanical,8.11,2,2,87,72,0,184,Yes
+STU0642,24,Female,BCA,Mechanical,7.62,3,2,74,65,0,23,Yes
+STU0643,23,Female,,Civil,5.54,0,2,60,73,1,69,No
+STU0644,20,Female,BCA,Computer Science,8.33,2,2,75,95,1,0,Yes
+STU0645,25,Male,,Other,6.53,0,3,99,62,0,134,Yes
+STU0646,20,Female,B.Tech,Other,5.79,1,3,25,56,0,66,No
+STU0647,26,Male,B.Tech,Electronics,5.45,2,2,29,68,0,,No
+STU0648,21,Male,MCA,Other,8.39,1,3,63,64,0,32,Yes
+STU0649,24,Female,B.Sc,Other,6.4,2,3,60,53,0,20,Yes
+STU0650,22,Male,B.Tech,Mathematics,6.87,1,1,78,80,0,118,Yes
+STU0651,24,Female,B.Tech,Mechanical,7.79,0,3,63,92,0,56,Yes
+STU0652,22,Male,MCA,IT,7.94,1,4,82,79,0,71,Yes
+STU0653,23,Female,B.Tech,IT,8.84,1,4,77,68,0,85,Yes
+STU0654,22,Other,B.Sc,Mathematics,8.91,2,2,71,51,0,58,No
+STU0655,22,Male,B.Sc,Other,,0,1,86,,2,6,Yes
+STU0656,21,Female,MCA,Other,,1,4,69,,0,68,Yes
+STU0657,24,Female,BCA,IT,6.18,1,3,54,71,0,,No
+STU0658,23,Male,B.Tech,Mathematics,5.12,1,1,37,51,0,93,No
+STU0659,21,Male,B.Tech,Computer Science,8.74,0,3,100,50,0,91,Yes
+STU0660,23,Other,B.Sc,,7.96,2,1,75,79,1,84,Yes
+STU0661,20,Male,BCA,Other,7.25,1,0,70,69,1,,No
+STU0662,20,Male,B.Tech,Computer Science,7.84,1,,64,80,3,86,No
+STU0663,26,Female,B.Sc,Mechanical,7.9,1,2,87,79,0,17,Yes
+STU0664,26,Male,BCA,Electronics,,1,2,,57,1,,Yes
+STU0665,22,Male,B.Sc,Other,6.1,0,3,44,65,0,24,No
+STU0666,23,Female,B.Tech,Mechanical,6.88,2,1,78,66,0,5,Yes
+STU0667,22,Male,BCA,Mathematics,8.3,3,3,65,,0,42,Yes
+STU0668,25,Female,B.Tech,Electronics,6.33,0,0,47,65,0,11,No
+STU0669,22,Female,M.Tech,Electronics,,1,1,,,0,107,Yes
+STU0670,24,Male,MCA,Mechanical,6.72,1,4,51,78,0,118,Yes
+STU0671,24,Female,,Civil,8.64,,1,64,68,0,0,Yes
+STU0672,26,Female,B.Tech,Civil,7.05,1,2,51,100,0,189,Yes
+STU0673,26,Female,B.Sc,,7.81,2,3,57,61,0,29,Yes
+STU0674,26,Female,B.Tech,Civil,,1,2,61,42,0,112,No
+STU0675,22,Female,B.Tech,Other,6.89,,4,42,68,1,34,No
+STU0676,22,Male,B.Tech,Mathematics,7.93,1,0,58,,0,103,Yes
+STU0677,20,Male,B.Sc,IT,9.82,0,3,76,,1,40,Yes
+STU0678,22,Female,B.Tech,Other,6.04,1,3,53,68,0,84,No
+STU0679,22,Female,B.Tech,Other,6.07,0,2,69,76,,41,Yes
+STU0680,25,Male,BCA,IT,7.97,2,4,76,35,0,52,Yes
+STU0681,26,Female,B.Tech,Electronics,6.52,1,0,62,77,4,73,No
+STU0682,25,Female,MCA,Electronics,8.42,1,4,78,78,0,92,Yes
+STU0683,24,Male,B.Sc,Electronics,5.7,1,2,66,58,0,125,No
+STU0684,26,Female,B.Tech,Other,6.89,1,2,96,47,0,89,Yes
+STU0685,22,Female,BCA,Mechanical,6.43,1,3,61,75,0,,No
+STU0686,23,Female,MCA,Computer Science,,2,1,67,79,1,101,No
+STU0687,20,Male,MCA,IT,6.01,0,2,71,70,0,94,No
+STU0688,20,,MCA,Civil,8.02,1,1,72,56,0,,No
+STU0689,21,Female,B.Tech,Civil,6.28,1,0,47,77,0,0,No
+STU0690,20,,BCA,Other,8.24,0,3,60,80,0,15,Yes
+STU0691,21,Female,BCA,Computer Science,6.12,0,,,78,1,,Yes
+STU0692,21,Male,B.Tech,Mechanical,7.18,1,4,62,29,0,0,No
+STU0693,24,Male,B.Tech,Mechanical,9.14,2,0,,,0,45,Yes
+STU0694,26,Male,BCA,Civil,6.41,2,4,,72,2,22,Yes
+STU0695,23,Female,MCA,IT,,2,4,73,64,1,143,Yes
+STU0696,22,Male,BCA,Mechanical,7.94,2,0,47,72,0,201,Yes
+STU0697,20,Male,BCA,Electronics,6.6,1,2,49,86,0,78,Yes
+STU0698,23,Male,B.Tech,Computer Science,6.78,0,0,79,86,0,64,No
+STU0699,26,Female,B.Tech,Electronics,,0,2,42,65,0,91,No
+STU0700,22,Male,B.Tech,Civil,8.57,0,3,90,69,0,73,Yes
+STU0701,25,Male,B.Sc,Mechanical,5.68,1,1,63,74,1,108,Yes
+STU0702,22,Female,B.Sc,Mechanical,7.5,0,3,69,77,0,,Yes
+STU0703,25,Male,MCA,Mathematics,8.06,0,0,71,65,0,134,No
+STU0704,23,Male,B.Tech,Computer Science,7.8,0,3,66,67,0,56,No
+STU0705,26,Female,B.Tech,Computer Science,8.02,2,2,40,,0,0,Yes
+STU0706,24,Male,B.Tech,,6.72,2,2,60,61,,59,No
+STU0707,26,Male,MCA,Civil,7.44,1,1,60,83,0,109,No
+STU0708,26,Female,B.Tech,IT,8.99,1,3,80,86,0,60,No
+STU0709,25,Other,B.Tech,IT,6.1,,1,56,53,0,77,No
+STU0710,24,Male,B.Tech,Mathematics,7.18,1,3,77,71,0,18,Yes
+STU0711,25,Male,BCA,Mechanical,,2,1,76,88,0,3,Yes
+STU0712,22,Male,B.Tech,Mathematics,7.34,1,3,54,64,1,,No
+STU0713,20,Female,B.Tech,Other,6.96,1,5,45,76,0,132,No
+STU0714,24,Male,B.Tech,,7.77,2,3,65,85,0,128,Yes
+STU0715,26,Female,B.Tech,IT,6.55,1,2,78,67,0,25,Yes
+STU0716,25,Male,B.Tech,,5.79,1,4,55,66,1,45,No
+STU0717,20,Female,B.Tech,Mechanical,7.68,0,2,58,68,1,62,No
+STU0718,25,Female,MCA,IT,6.21,1,2,68,41,0,0,Yes
+STU0719,20,Female,M.Tech,IT,7.44,0,2,,61,4,105,No
+STU0720,22,Male,MCA,Other,6.74,1,1,74,37,0,117,No
+STU0721,21,Male,B.Tech,IT,7.36,2,3,66,73,0,,Yes
+STU0722,24,Male,B.Sc,Civil,8.04,1,2,63,63,0,78,Yes
+STU0723,22,Female,MCA,Civil,7.94,2,2,65,68,0,74,No
+STU0724,25,Female,BCA,Civil,6.39,2,4,65,78,0,95,No
+STU0725,23,Female,B.Tech,,7.03,2,2,,76,3,107,Yes
+STU0726,23,Male,B.Tech,Computer Science,7.21,,2,55,89,2,110,No
+STU0727,24,Female,B.Tech,Computer Science,8.82,3,2,76,67,0,104,Yes
+STU0728,25,Male,B.Tech,IT,8.36,2,,63,62,0,35,Yes
+STU0729,20,Male,B.Tech,IT,6.98,1,1,58,83,3,55,No
+STU0730,20,Male,B.Tech,Mathematics,7.76,2,3,49,62,0,140,Yes
+STU0731,24,Female,B.Tech,IT,8.12,0,3,55,63,,125,Yes
+STU0732,22,Male,B.Tech,,8.88,1,1,81,70,0,66,Yes
+STU0733,20,Female,MCA,Other,,0,1,52,63,0,87,Yes
+STU0734,21,Male,B.Tech,IT,9.1,0,0,70,58,0,0,No
+STU0735,26,Female,B.Tech,Computer Science,7.31,1,1,75,65,,75,Yes
+STU0736,26,Other,B.Tech,IT,8.57,0,2,73,69,0,111,Yes
+STU0737,24,Female,B.Sc,Other,7.81,0,5,,58,0,77,Yes
+STU0738,26,Female,M.Tech,Other,9.95,1,4,84,92,3,0,No
+STU0739,23,Female,B.Tech,IT,,0,4,76,52,2,88,Yes
+STU0740,20,Male,B.Sc,Civil,9.03,0,1,90,64,0,61,Yes
+STU0741,20,Male,B.Tech,Mathematics,8.11,1,2,69,61,3,53,No
+STU0742,23,Female,B.Tech,Other,7.5,0,2,80,51,0,106,Yes
+STU0743,24,Male,B.Tech,Mechanical,7.08,3,4,66,73,0,104,Yes
+STU0744,20,Male,B.Tech,IT,7.73,2,4,81,90,0,161,Yes
+STU0745,23,Female,BCA,Mechanical,8.61,0,2,67,94,0,82,No
+STU0746,22,Male,,Mechanical,7.37,0,1,76,100,0,106,Yes
+STU0747,20,Female,B.Tech,Mathematics,7.37,0,0,47,61,0,,No
+STU0748,23,Male,B.Tech,Mechanical,6.7,2,2,47,73,1,43,No
+STU0749,23,Male,B.Tech,IT,7.18,1,2,76,67,0,,Yes
+STU0750,24,Female,M.Tech,,8.82,0,2,76,69,3,15,No
+STU0751,23,Male,B.Tech,Computer Science,9.2,1,3,87,76,0,19,Yes
+STU0752,26,Other,BCA,Other,8.51,0,3,43,48,0,0,No
+STU0753,25,Male,B.Tech,Civil,7.83,1,1,95,54,2,0,Yes
+STU0754,24,Male,B.Tech,Electronics,,2,0,94,70,2,117,Yes
+STU0755,20,Female,,Civil,6.95,3,2,94,,0,30,Yes
+STU0756,25,Female,BCA,Computer Science,5.92,2,2,65,100,0,95,Yes
+STU0757,25,,B.Tech,Civil,7.13,0,5,50,46,0,92,No
+STU0758,24,Male,M.Tech,Other,6.17,0,4,36,84,0,108,No
+STU0759,23,Male,B.Sc,Other,6.53,1,3,55,71,0,112,No
+STU0760,26,Other,B.Tech,Mathematics,6.92,1,3,45,64,0,16,Yes
+STU0761,23,Female,BCA,Electronics,7.19,0,2,80,83,0,117,Yes
+STU0762,20,Female,MCA,IT,7.95,1,4,,71,0,173,Yes
+STU0763,23,Female,BCA,Mechanical,6.34,0,2,64,42,0,11,No
+STU0764,23,Male,B.Tech,IT,7.35,1,1,42,76,0,66,Yes
+STU0765,23,Female,B.Tech,Electronics,5.37,,1,42,83,3,46,No
+STU0766,21,Male,MCA,IT,6.46,0,4,58,65,0,107,Yes
+STU0767,24,Male,B.Tech,Mechanical,,2,2,38,54,0,0,No
+STU0768,26,Male,BCA,Civil,,1,2,97,,1,0,Yes
+STU0769,22,Female,B.Tech,Computer Science,,0,0,36,62,1,52,No
+STU0770,21,Female,B.Tech,Other,8.67,2,2,,51,1,170,No
+STU0771,26,Female,B.Tech,Mathematics,8.27,,2,,,0,141,Yes
+STU0772,25,Female,BCA,Other,6.16,1,2,53,92,0,46,No
+STU0773,23,Male,B.Tech,Computer Science,6.2,2,4,63,75,0,143,Yes
+STU0774,26,Male,B.Tech,Mechanical,7.87,2,4,64,65,3,38,No
+STU0775,21,Other,B.Tech,Mechanical,6.88,0,2,69,63,0,85,No
+STU0776,24,Male,B.Tech,Computer Science,7.39,0,4,50,90,0,77,No
+STU0777,21,Male,M.Tech,IT,7.33,3,0,48,61,0,99,Yes
+STU0778,23,Male,B.Tech,Civil,6.99,1,1,63,49,1,34,No
+STU0779,22,Male,B.Tech,Civil,5.89,0,1,58,66,0,76,Yes
+STU0780,20,Male,B.Sc,Other,6.92,1,3,58,90,0,93,Yes
+STU0781,26,Female,BCA,Other,8.25,0,3,51,60,0,110,Yes
+STU0782,22,Male,B.Sc,Computer Science,8.55,1,2,78,74,0,27,Yes
+STU0783,20,Male,MCA,IT,8.19,0,1,74,81,2,90,Yes
+STU0784,26,Male,BCA,Mechanical,6.86,0,0,61,82,2,0,No
+STU0785,25,Male,B.Tech,Civil,7.97,1,4,77,53,0,71,Yes
+STU0786,22,Female,B.Tech,Other,8.75,0,2,80,63,0,162,Yes
+STU0787,22,Male,B.Tech,Mechanical,5,1,1,60,82,1,170,No
+STU0788,24,Female,B.Tech,IT,8.72,0,3,34,41,0,76,No
+STU0789,25,Female,MCA,Electronics,7.0,0,2,,66,0,85,No
+STU0790,26,Female,B.Sc,Other,8.29,,,78,65,0,78,No
+STU0791,26,Female,BCA,Electronics,5,2,0,55,72,3,123,No
+STU0792,22,Female,B.Tech,Computer Science,6.57,1,3,55,89,2,60,No
+STU0793,24,Male,B.Tech,Other,7.43,1,,68,72,0,163,Yes
+STU0794,23,Male,B.Tech,Electronics,7.76,0,3,,72,2,103,No
+STU0795,25,Female,M.Tech,Civil,,1,0,,66,2,105,No
+STU0796,22,Male,B.Tech,Mathematics,6.6,1,1,100,72,1,100,No
+STU0797,25,Male,B.Sc,IT,7.87,0,1,65,77,0,50,No
+STU0798,21,Male,B.Tech,Other,7.67,0,4,77,89,0,19,No
+STU0799,26,Female,B.Tech,Civil,,0,1,65,38,0,102,No
+STU0800,20,Male,BCA,IT,5.44,0,3,51,82,2,50,No
+STU0801,23,Female,B.Tech,IT,7.34,0,3,64,62,0,132,Yes
+STU0802,21,Female,BCA,Civil,8.58,0,3,73,70,1,161,Yes
+STU0803,24,Female,BCA,,7.38,0,0,46,46,0,40,No
+STU0804,21,Female,B.Tech,Mechanical,5.5,1,2,66,63,0,82,Yes
+STU0805,22,Female,BCA,Electronics,,1,5,46,71,0,55,Yes
+STU0806,26,Female,MCA,Electronics,7.98,0,2,74,68,0,63,No
+STU0807,25,Male,,Electronics,5.66,,2,57,66,0,44,No
+STU0808,26,Male,B.Tech,Civil,8.87,,2,64,80,3,144,Yes
+STU0809,24,Male,B.Tech,Mathematics,9.05,1,4,74,80,3,38,Yes
+STU0810,25,Female,B.Tech,Computer Science,8.69,1,4,79,82,0,64,Yes
+STU0811,21,Female,M.Tech,Mechanical,7.35,0,2,67,49,0,177,Yes
+STU0812,26,Female,B.Tech,Computer Science,7.13,0,1,49,87,0,65,Yes
+STU0813,22,Male,,Civil,8.02,1,0,66,73,,63,No
+STU0814,26,Male,B.Sc,Electronics,8.63,1,1,96,,0,74,Yes
+STU0815,21,Male,B.Tech,,,3,3,59,82,0,51,Yes
+STU0816,21,Female,B.Tech,Mechanical,7.15,1,2,71,55,0,63,Yes
+STU0817,25,Male,B.Tech,Computer Science,8.51,1,1,,51,0,18,Yes
+STU0818,26,Female,BCA,IT,6.74,0,,79,80,0,119,Yes
+STU0819,23,Male,B.Sc,Electronics,7.26,1,1,80,54,0,59,No
+STU0820,21,Male,BCA,Mathematics,6.87,1,3,48,,0,112,Yes
+STU0821,22,Female,B.Tech,Civil,7.05,0,2,83,86,0,83,No
+STU0822,26,Female,B.Tech,Electronics,7.63,1,2,98,78,0,72,No
+STU0823,23,Male,B.Tech,Civil,6.36,1,1,88,59,0,110,Yes
+STU0824,24,Male,B.Tech,Civil,5.76,0,3,59,92,0,99,No
+STU0825,25,Male,B.Sc,Civil,7.39,2,4,49,51,0,120,Yes
+STU0826,22,Male,B.Tech,IT,7.71,1,3,88,67,0,50,Yes
+STU0827,22,Female,MCA,Other,7.05,1,2,52,68,1,54,No
+STU0828,22,Female,B.Tech,Computer Science,7.44,1,2,25,51,3,127,No
+STU0829,25,Female,B.Tech,IT,8.79,0,1,60,77,0,79,No
+STU0830,20,Male,B.Tech,Civil,8.51,1,2,66,81,0,101,Yes
+STU0831,21,Female,MCA,Other,9.54,0,4,93,37,1,,Yes
+STU0832,23,Female,B.Tech,Electronics,6.67,0,5,76,,0,139,Yes
+STU0833,23,Male,BCA,Electronics,9.51,1,2,62,72,0,161,Yes
+STU0834,20,Male,BCA,Mathematics,9.53,,1,100,74,0,82,Yes
+STU0835,21,Male,B.Tech,Electronics,8.49,0,,53,82,,65,Yes
+STU0836,24,Male,B.Tech,,6.17,1,1,35,40,0,99,Yes
+STU0837,24,Male,MCA,Civil,5.53,1,0,62,77,0,66,No
+STU0838,24,Male,B.Tech,IT,8.33,0,3,69,49,0,19,Yes
+STU0839,25,Female,B.Tech,Electronics,8.01,0,1,53,62,0,80,No
+STU0840,25,Male,B.Tech,Computer Science,7.1,0,,92,66,,149,Yes
+STU0841,26,Male,B.Tech,Other,6.36,1,3,52,61,1,22,No
+STU0842,26,Male,B.Tech,Mechanical,6.95,3,1,77,85,,55,No
+STU0843,20,Male,B.Tech,Other,6.81,0,2,71,92,2,29,No
+STU0844,23,Female,B.Tech,Mechanical,5,1,1,66,,3,107,No
+STU0845,22,Female,B.Tech,IT,7.43,0,3,84,81,0,68,Yes
+STU0846,21,Male,MCA,Other,5.21,0,2,46,61,0,63,No
+STU0847,22,Female,MCA,Mathematics,9.13,1,3,80,56,2,73,Yes
+STU0848,25,Male,B.Sc,Mechanical,7.3,1,3,36,75,0,58,No
+STU0849,20,Female,B.Tech,Electronics,,1,1,35,71,0,62,Yes
+STU0850,26,Female,B.Tech,Computer Science,,0,3,84,77,0,116,Yes
+STU0851,24,Female,B.Sc,,7.99,1,4,73,60,0,61,No
+STU0852,23,Male,B.Tech,Other,6.84,1,1,50,70,1,85,No
+STU0853,26,Male,B.Tech,Other,8.02,1,,73,68,2,102,Yes
+STU0854,24,Male,BCA,Computer Science,,0,3,68,67,0,39,No
+STU0855,20,Male,B.Tech,,5.8,2,3,64,89,0,167,Yes
+STU0856,24,Male,B.Tech,Computer Science,6.6,0,1,69,79,2,,No
+STU0857,26,Male,B.Sc,Other,9.71,2,0,100,50,0,42,Yes
+STU0858,25,Male,MCA,IT,7.82,1,2,50,60,0,103,Yes
+STU0859,23,Male,B.Sc,Other,7.21,1,4,58,70,1,103,Yes
+STU0860,20,Male,B.Sc,Mechanical,8.29,2,1,72,69,2,34,Yes
+STU0861,25,Female,M.Tech,Electronics,5.82,2,1,79,66,0,112,Yes
+STU0862,23,Male,BCA,IT,6.78,1,4,80,31,0,110,Yes
+STU0863,24,Female,M.Tech,IT,7.01,0,4,49,55,1,53,Yes
+STU0864,23,,M.Tech,Other,7.51,0,1,43,78,0,,No
+STU0865,26,Male,B.Tech,Computer Science,6.56,1,1,38,67,1,63,No
+STU0866,24,,BCA,IT,8.34,0,3,78,65,0,91,Yes
+STU0867,22,Female,MCA,Mathematics,7.47,0,3,68,67,2,83,Yes
+STU0868,20,Male,B.Tech,Electronics,8.48,1,1,59,47,,72,Yes
+STU0869,26,Female,B.Tech,Mechanical,6.74,1,2,61,,0,202,Yes
+STU0870,23,Male,B.Tech,Other,6.34,0,1,44,58,0,65,Yes
+STU0871,23,Female,B.Tech,Other,,1,1,72,52,,86,No
+STU0872,22,Female,M.Tech,Civil,7.55,1,3,50,89,0,65,Yes
+STU0873,22,Male,BCA,Civil,7.26,0,2,80,69,4,40,No
+STU0874,24,Female,B.Tech,Mathematics,8.2,2,1,77,65,0,93,Yes
+STU0875,24,Male,B.Tech,Mechanical,6.14,2,1,64,,0,82,Yes
+STU0876,25,Female,B.Tech,Civil,5.89,0,3,49,75,0,17,No
+STU0877,25,Female,B.Tech,Electronics,5.46,0,1,56,53,0,83,No
+STU0878,20,Male,B.Tech,Mechanical,7.47,0,1,68,61,0,89,Yes
+STU0879,22,Female,B.Tech,Electronics,7.98,1,2,65,68,4,115,No
+STU0880,20,Female,B.Sc,Mechanical,5.23,1,0,59,64,1,28,No
+STU0881,26,Female,B.Tech,Civil,6.43,1,2,47,58,,62,No
+STU0882,24,Male,,,6.29,1,5,67,46,0,,No
+STU0883,23,,,Mathematics,6.81,1,0,54,72,0,128,Yes
+STU0884,21,Female,B.Sc,Mathematics,7.7,1,3,55,56,2,115,No
+STU0885,20,Male,B.Tech,Computer Science,,2,4,61,63,1,100,Yes
+STU0886,24,Male,M.Tech,Other,7.34,2,3,60,63,0,82,No
+STU0887,21,Male,BCA,Electronics,6.6,,3,80,85,0,89,No
+STU0888,24,Male,B.Tech,Electronics,5.95,0,2,83,73,1,59,No
+STU0889,21,Male,B.Tech,Mathematics,7.51,,1,65,79,0,106,No
+STU0890,26,Female,B.Sc,IT,7.55,0,2,51,90,0,57,No
+STU0891,22,Female,B.Tech,Other,8.5,2,4,58,52,1,34,Yes
+STU0892,26,Male,B.Tech,Electronics,8.21,1,1,83,64,4,132,No
+STU0893,21,Male,MCA,Electronics,6.66,,,46,67,0,116,Yes
+STU0894,23,Female,B.Tech,Civil,6.48,1,2,55,,0,76,No
+STU0895,23,Female,BCA,IT,7.2,1,2,75,70,0,90,Yes
+STU0896,25,Female,MCA,Computer Science,7.45,0,2,70,57,1,0,No
+STU0897,20,Female,BCA,Computer Science,7.89,1,3,75,54,4,106,No
+STU0898,23,Male,MCA,Computer Science,6.33,2,2,74,40,0,,No
+STU0899,21,Male,B.Tech,Civil,,0,1,77,83,0,74,Yes
+STU0900,24,Female,B.Sc,Computer Science,7.42,0,2,43,,0,52,No
+STU0901,21,Female,B.Tech,Computer Science,8.07,0,4,,59,0,,Yes
+STU0902,21,Female,,IT,9.34,3,3,89,57,0,114,Yes
+STU0903,22,Male,M.Tech,IT,8.93,0,2,96,46,,132,Yes
+STU0904,23,Male,BCA,Mathematics,7.81,1,3,53,39,1,106,No
+STU0905,20,Male,B.Tech,Mathematics,5.63,1,4,49,70,0,96,Yes
+STU0906,23,Male,,Computer Science,7.74,1,2,52,67,0,69,Yes
+STU0907,20,Male,B.Sc,Electronics,6.11,1,2,54,74,0,73,No
+STU0908,26,Male,B.Tech,Computer Science,7.35,0,0,79,61,1,55,Yes
+STU0909,20,Male,MCA,IT,7.61,0,2,76,,0,155,No
+STU0910,22,Female,B.Tech,IT,6.47,1,1,64,75,0,118,No
+STU0911,20,Female,B.Tech,Mathematics,7.45,2,2,78,55,0,32,Yes
+STU0912,26,Female,B.Tech,Other,5.89,0,3,64,81,0,89,No
+STU0913,22,Female,BCA,Mechanical,7.28,0,4,38,67,2,64,Yes
+STU0914,26,Other,MCA,IT,7.21,1,,48,64,0,7,Yes
+STU0915,20,Male,B.Sc,IT,8.23,2,,92,82,0,28,Yes
+STU0916,22,Male,BCA,Civil,7.11,2,3,83,,2,32,No
+STU0917,23,Male,B.Tech,Other,8.71,2,2,45,63,0,125,Yes
+STU0918,22,Male,B.Tech,Other,6.77,1,4,56,82,4,76,No
+STU0919,24,Female,B.Tech,Civil,7.54,0,2,62,73,0,118,Yes
+STU0920,25,Female,B.Tech,Mechanical,7.07,,2,56,68,0,119,No
+STU0921,21,Female,M.Tech,IT,6.95,1,,52,,3,162,Yes
+STU0922,23,Female,B.Tech,Electronics,5.85,0,2,58,,0,107,No
+STU0923,20,Male,B.Tech,Electronics,7.28,0,2,52,58,0,134,No
+STU0924,25,Female,MCA,Computer Science,7.47,0,3,69,44,0,11,Yes
+STU0925,20,Female,B.Tech,Computer Science,7.67,2,3,89,43,0,5,Yes
+STU0926,20,Female,B.Tech,Computer Science,9.0,0,4,54,75,0,112,Yes
+STU0927,21,Male,B.Tech,Other,7.97,1,1,89,73,0,78,Yes
+STU0928,24,Other,MCA,Mechanical,5.72,1,2,35,53,0,70,No
+STU0929,20,Female,M.Tech,IT,7.44,1,0,52,88,0,77,Yes
+STU0930,24,Female,B.Sc,Mechanical,8.66,2,1,,,1,121,Yes
+STU0931,20,Female,B.Tech,Other,9.05,2,2,73,,0,108,Yes
+STU0932,20,Male,B.Tech,Computer Science,6.45,1,1,46,58,0,30,Yes
+STU0933,24,Male,B.Sc,Mechanical,7.52,0,3,75,79,2,76,No
+STU0934,23,Male,MCA,Other,5.78,1,2,58,82,1,99,Yes
+STU0935,24,Female,B.Tech,Computer Science,,2,1,63,67,0,62,Yes
+STU0936,24,Female,BCA,Computer Science,6.52,1,3,36,76,0,,Yes
+STU0937,21,Female,BCA,Other,7.18,1,2,49,74,0,46,No
+STU0938,21,Male,B.Tech,Mechanical,8.88,1,0,78,54,0,124,Yes
+STU0939,20,Female,B.Tech,Mechanical,8.24,0,2,78,49,0,,Yes
+STU0940,24,Female,B.Sc,Mechanical,9.22,1,2,75,55,1,103,No
+STU0941,25,Female,BCA,,5.61,1,3,60,68,0,22,No
+STU0942,22,Female,B.Sc,IT,6.56,0,4,86,64,0,86,Yes
+STU0943,25,Female,B.Tech,Other,7.6,0,1,75,58,0,42,No
+STU0944,24,Female,B.Tech,Mechanical,6.09,2,0,46,52,0,92,No
+STU0945,22,Female,B.Tech,Mechanical,7.42,0,2,47,59,0,136,Yes
+STU0946,24,Female,MCA,Electronics,7.28,2,1,58,61,3,21,No
+STU0947,20,Female,B.Tech,Electronics,6.74,1,1,71,100,0,98,Yes
+STU0948,21,Male,B.Tech,Mathematics,,2,3,41,67,0,134,Yes
+STU0949,24,Female,BCA,Electronics,,0,0,70,55,0,96,No
+STU0950,24,Male,M.Tech,Mathematics,7.1,2,,,39,0,42,No
+STU0951,24,Male,B.Sc,Computer Science,6.22,2,0,,46,0,34,Yes
+STU0952,26,Male,MCA,Electronics,8.0,2,3,57,57,0,133,Yes
+STU0953,20,Male,B.Tech,IT,6.76,0,3,51,78,,92,No
+STU0954,23,Female,MCA,Computer Science,7.02,0,2,63,62,0,72,No
+STU0955,23,Male,B.Tech,Computer Science,5.92,2,1,46,67,3,54,Yes
+STU0956,23,,B.Sc,Electronics,7.86,1,2,74,53,1,155,Yes
+STU0957,20,Female,B.Sc,Other,6.04,0,1,63,72,1,82,Yes
+STU0958,26,Female,B.Tech,Computer Science,6.28,,0,55,92,0,76,No
+STU0959,21,Female,B.Sc,Other,6.71,,3,69,100,0,63,Yes
+STU0960,22,Male,MCA,,,1,1,,67,1,0,No
+STU0961,24,Female,BCA,Mathematics,7.65,0,2,42,55,1,39,No
+STU0962,23,Male,B.Tech,Other,,0,1,59,48,2,93,No
+STU0963,20,Male,B.Tech,Electronics,5,2,2,43,63,0,41,No
+STU0964,26,Male,B.Tech,Civil,6.33,0,2,64,70,0,62,No
+STU0965,22,Male,B.Tech,Mechanical,5.5,1,2,68,80,0,68,Yes
+STU0966,22,Male,,Mechanical,6.26,1,3,43,67,0,66,No
+STU0967,23,Female,B.Tech,Mathematics,7.0,0,2,54,49,0,49,No
+STU0968,26,Female,B.Tech,Electronics,,2,4,61,67,1,15,Yes
+STU0969,20,Female,B.Tech,IT,8.78,0,3,87,89,0,109,Yes
+STU0970,20,Male,B.Tech,IT,6.61,2,3,50,57,3,3,No
+STU0971,26,Female,B.Sc,Other,8.39,1,3,52,68,0,38,Yes
+STU0972,21,Female,B.Tech,Other,7.43,,0,79,60,2,31,Yes
+STU0973,24,Male,MCA,Computer Science,6.68,1,1,74,74,4,76,No
+STU0974,25,Male,B.Tech,IT,,0,2,57,80,0,,Yes
+STU0975,21,Male,B.Sc,IT,7.28,1,3,25,56,0,148,No
+STU0976,21,,B.Sc,IT,7.54,1,4,58,67,0,86,Yes
+STU0977,20,Male,B.Tech,Civil,6.95,1,2,73,41,0,80,No
+STU0978,21,Female,BCA,,6.98,2,2,82,,0,113,Yes
+STU0979,26,Male,B.Sc,Mathematics,8.26,1,1,79,73,0,52,Yes
+STU0980,20,Female,B.Sc,Computer Science,6.35,1,2,67,,1,69,No
+STU0981,26,Male,B.Sc,IT,6.92,1,3,56,63,0,72,No
+STU0982,20,Male,B.Sc,Electronics,7.04,0,5,86,65,0,,No
+STU0983,26,Female,B.Tech,Electronics,7.62,2,4,54,,3,0,No
+STU0984,26,Male,B.Tech,Civil,7.16,1,2,72,74,0,127,Yes
+STU0985,24,Female,B.Tech,Computer Science,8.8,0,3,70,,0,166,Yes
+STU0986,21,Female,B.Sc,,5.93,1,,85,100,1,,Yes
+STU0987,23,Female,B.Sc,Other,6.9,0,0,61,82,0,,Yes
+STU0988,26,Male,B.Tech,,7.34,1,0,75,62,0,95,Yes
+STU0989,25,Male,BCA,IT,,1,2,63,72,2,83,No
+STU0990,23,Male,B.Sc,Civil,7.86,1,2,87,68,0,107,Yes
+STU0991,21,Female,B.Tech,Electronics,8.77,1,3,74,88,1,114,No
+STU0992,20,Female,B.Tech,Mechanical,,1,2,57,53,0,136,Yes
+STU0993,23,Female,BCA,Civil,5.75,2,1,69,71,0,56,No
+STU0994,20,Male,B.Tech,Mathematics,5.65,,2,92,55,0,43,No
+STU0995,26,Male,MCA,Mathematics,7.11,1,1,,49,1,105,No
+STU0996,20,Male,M.Tech,Mathematics,8.03,1,1,96,75,1,103,Yes
+STU0997,26,Female,B.Tech,Mathematics,8.7,0,2,,100,0,40,Yes
+STU0998,23,Male,B.Tech,Computer Science,7.98,0,4,74,81,0,41,Yes
+STU0999,26,Male,B.Tech,Other,8.46,,3,53,74,0,106,No
+STU1000,20,Male,B.Sc,Computer Science,6.65,1,4,86,,0,58,Yes
+STU1001,20,Male,,Mechanical,7.72,1,2,85,64,0,42,Yes
+STU1002,25,Male,,Computer Science,7.59,1,2,63,56,1,0,Yes
+STU1003,22,Female,B.Sc,Electronics,7.18,3,1,67,55,0,15,Yes
+STU1004,26,Female,MCA,Civil,8.85,1,3,76,66,2,81,Yes
+STU1005,21,Female,MCA,Computer Science,8.41,0,1,64,79,1,63,Yes
+STU1006,26,Male,B.Tech,Mathematics,6.65,0,3,58,72,0,45,Yes
+STU1007,20,Female,B.Tech,IT,6.1,1,2,85,67,2,153,Yes
+STU1008,23,Male,BCA,Mechanical,6.75,1,2,71,74,0,135,No
+STU1009,23,Male,B.Tech,IT,6.93,1,3,52,70,0,81,No
+STU1010,23,Female,B.Sc,Electronics,9.04,1,3,72,46,0,67,Yes
+STU1011,24,Male,B.Tech,Other,5.5,1,3,69,76,0,110,Yes
+STU1012,24,Female,B.Sc,Computer Science,6.7,1,3,65,63,4,130,Yes
+STU1013,23,Female,B.Sc,Mechanical,5.51,0,2,62,91,0,43,No
+STU1014,20,Female,B.Sc,Other,6.89,2,5,60,84,0,128,Yes
+STU1015,23,Male,BCA,IT,7.48,0,3,66,72,0,67,No
+STU1016,21,Male,BCA,Other,7.82,0,5,100,73,0,49,Yes
+STU1017,25,Male,B.Tech,Mechanical,5.14,2,1,53,37,1,106,No
+STU1018,26,Male,BCA,Electronics,8.05,0,0,65,65,2,43,Yes
+STU1019,23,Male,B.Sc,Civil,7.99,2,3,84,65,3,128,No
+STU1020,22,Male,BCA,Civil,7.7,1,0,78,55,1,19,No
+STU1021,23,Male,BCA,Computer Science,6.09,1,3,79,94,0,,No
+STU1022,20,Male,B.Tech,,,,2,75,56,0,21,Yes
+STU1023,25,Male,BCA,Mathematics,7.54,2,0,64,84,0,29,No
+STU1024,22,Female,B.Sc,Mechanical,6.78,2,1,39,82,0,116,Yes
+STU1025,24,Male,B.Sc,Electronics,7.52,1,4,57,51,0,20,No
+STU1026,21,Female,B.Tech,IT,8.61,2,2,,75,0,58,Yes
+STU1027,26,Female,MCA,,6.82,2,2,66,63,0,82,No
+STU1028,25,Female,B.Tech,Computer Science,5.41,1,3,61,81,3,109,No
+STU1029,22,Male,BCA,Other,6.82,1,3,52,82,0,49,Yes
+STU1030,24,Female,B.Tech,Mechanical,7.98,0,3,62,47,0,111,Yes
+STU1031,25,Male,B.Tech,Mechanical,6.44,0,4,,53,0,50,No
+STU1032,22,Male,M.Tech,IT,5.85,1,0,68,71,1,,No
+STU1033,25,Male,BCA,Mathematics,6.81,1,3,68,60,2,94,Yes
+STU1034,22,Female,M.Tech,Computer Science,7.08,1,3,,79,0,96,No
+STU1035,20,Female,B.Tech,IT,8.73,1,3,56,42,0,92,Yes
+STU1036,23,Male,BCA,IT,6.34,1,1,56,38,0,65,No
+STU1037,26,Male,M.Tech,Computer Science,,3,3,39,100,2,85,No
+STU1038,20,,BCA,Computer Science,6.98,0,5,59,55,,,Yes
+STU1039,21,Male,BCA,Other,,2,1,73,60,0,88,Yes
+STU1040,23,Male,B.Tech,Civil,7.96,0,0,58,80,0,21,Yes
+STU1041,24,Male,B.Tech,Civil,9.06,1,4,73,86,0,85,Yes
+STU1042,23,Male,B.Tech,Civil,6.14,1,1,49,84,2,0,No
+STU1043,23,,B.Tech,Mechanical,7.66,2,1,73,65,0,123,Yes
+STU1044,25,Male,B.Tech,IT,6.05,2,2,70,61,0,69,No
+STU1045,23,Male,B.Tech,Mechanical,7.21,0,4,72,92,3,77,No
+STU1046,24,Female,B.Tech,Other,,0,2,68,59,0,16,No
+STU1047,23,Female,B.Tech,Mechanical,7.48,0,3,55,59,0,96,No
+STU1048,26,Female,B.Sc,Computer Science,6.12,2,2,59,58,0,7,Yes
+STU1049,22,Male,B.Sc,Electronics,5,2,4,39,60,2,75,No
+STU1050,22,Male,B.Tech,Other,7.56,3,2,57,85,0,107,Yes
+STU1051,20,Female,M.Tech,Computer Science,7.66,0,3,45,64,2,42,Yes
+STU1052,25,Female,B.Tech,Other,6.3,2,1,67,,0,58,No
+STU1053,21,Female,M.Tech,Civil,8.24,,3,69,61,1,84,Yes
+STU1054,23,Female,B.Sc,Mechanical,5.26,1,,67,47,0,140,Yes
+STU1055,21,Male,B.Sc,Mathematics,5,2,4,66,56,,124,No
+STU1056,25,Male,B.Sc,Civil,,0,0,57,69,4,136,No
+STU1057,25,Male,MCA,Mathematics,,1,3,53,71,0,76,Yes
+STU1058,23,Female,B.Tech,Computer Science,9.27,1,4,88,77,0,136,Yes
+STU1059,23,Female,B.Tech,Civil,8.67,2,2,,94,1,77,Yes
+STU1060,21,Female,B.Tech,Civil,5.62,0,2,45,55,0,181,No
+STU1061,25,Male,BCA,Mathematics,6.89,1,1,57,97,0,66,No
+STU1062,26,Male,B.Tech,Mathematics,9.44,0,3,81,54,1,42,Yes
+STU1063,20,Female,B.Tech,Electronics,6.06,1,4,65,72,0,99,No
+STU1064,20,Female,B.Sc,Electronics,,2,5,96,58,0,136,Yes
+STU1065,23,Female,BCA,Mechanical,8.32,0,2,50,,1,0,Yes
+STU1066,21,Male,,Electronics,6.67,0,3,66,74,0,30,Yes
+STU1067,23,Female,B.Tech,Civil,5.5,0,2,64,88,0,40,Yes
+STU1068,20,Female,MCA,Computer Science,9.07,3,2,97,55,3,90,No
+STU1069,20,Male,B.Sc,Other,7.21,0,3,75,63,0,49,No
+STU1070,24,Female,MCA,Computer Science,8.27,0,2,40,78,0,0,Yes
+STU1071,23,Female,B.Sc,IT,7.51,1,2,60,48,0,87,No
+STU1072,21,Female,B.Sc,Computer Science,7.41,1,0,77,,0,57,Yes
+STU1073,20,Female,B.Tech,Other,5.91,0,2,55,77,0,39,No
+STU1074,20,Male,B.Tech,Electronics,7.74,3,0,55,50,1,138,Yes
+STU1075,26,Male,MCA,Civil,7.39,2,3,55,,3,74,No
+STU1076,24,Male,B.Tech,Computer Science,6.85,1,0,44,57,0,93,No
+STU1077,23,Female,M.Tech,Other,7.51,2,,,58,0,59,Yes
+STU1078,25,Female,BCA,Computer Science,8.51,1,3,59,65,0,20,Yes
+STU1079,24,Male,BCA,IT,5,0,1,57,62,1,38,No
+STU1080,22,Male,B.Tech,Other,5.42,1,2,74,,2,150,No
+STU1081,21,Female,B.Tech,Other,6.07,0,1,70,80,0,115,Yes
+STU1082,22,Female,B.Sc,Mechanical,7.11,,2,39,95,0,58,Yes
+STU1083,22,Female,MCA,Civil,7.71,2,1,59,,0,151,Yes
+STU1084,20,Male,,,,0,,52,57,0,60,No
+STU1085,23,Female,B.Sc,Civil,7.67,1,1,59,59,0,0,Yes
+STU1086,25,Female,B.Tech,Electronics,,2,5,75,50,0,135,Yes
+STU1087,24,Male,M.Tech,Civil,8.21,0,1,69,97,0,80,Yes
+STU1088,22,Female,B.Tech,Other,5.76,2,2,38,49,0,85,Yes
+STU1089,22,Male,B.Tech,Electronics,7.06,1,4,58,65,0,61,No
+STU1090,25,Male,B.Tech,Civil,8.02,0,3,59,61,0,,Yes
+STU1091,23,Female,B.Tech,Mechanical,7.09,0,4,73,53,0,2,Yes
+STU1092,21,Male,BCA,Computer Science,7.19,2,4,58,59,2,112,Yes
+STU1093,23,Male,B.Sc,Computer Science,6.13,,3,58,77,1,31,No
+STU1094,23,Female,B.Tech,Electronics,6.51,,2,49,64,0,49,No
+STU1095,22,Male,B.Sc,IT,8.26,0,1,55,77,0,97,Yes
+STU1096,23,Female,BCA,Civil,5.84,,3,,62,2,55,No
+STU1097,24,Female,MCA,Other,,1,2,70,68,0,117,No
+STU1098,21,Male,B.Tech,IT,7.31,0,3,52,84,1,42,No
+STU1099,24,Female,MCA,Other,,2,1,89,84,2,22,Yes
+STU1100,21,Male,B.Tech,IT,5.71,1,3,58,61,0,97,No
+STU1101,26,Male,MCA,Mechanical,7.38,3,5,82,52,0,97,Yes
+STU1102,21,Male,B.Tech,Electronics,7.79,2,3,52,77,1,63,No
+STU1103,22,Male,BCA,Computer Science,7.0,1,1,86,67,1,58,Yes
+STU1104,22,Male,B.Tech,IT,7.23,0,2,66,59,0,76,No
+STU1105,25,Male,MCA,Other,6.75,1,2,65,,1,0,Yes
+STU1106,25,Female,MCA,,7.3,,1,74,92,3,48,No
+STU1107,21,Female,BCA,Mechanical,7.17,1,3,80,48,0,73,Yes
+STU1108,26,Female,B.Tech,IT,6.07,1,2,65,62,0,,No
+STU1109,22,Female,B.Sc,Mechanical,6.65,2,3,76,61,0,50,No
+STU1110,20,Male,,Civil,,0,1,85,51,2,180,Yes
+STU1111,25,Female,B.Tech,Mechanical,7.54,1,0,78,,0,77,Yes
+STU1112,21,Male,B.Tech,Other,6.41,0,2,51,47,0,95,Yes
+STU1113,23,Male,MCA,Mathematics,8.11,2,1,93,100,1,120,Yes
+STU1114,24,Female,B.Tech,,8.58,1,5,100,,0,125,Yes
+STU1115,22,Female,MCA,Other,7.72,1,1,81,,0,162,Yes
+STU1116,25,Female,B.Tech,IT,6.66,1,1,60,64,0,59,No
+STU1117,21,Male,B.Tech,Civil,6.61,0,3,66,72,1,75,Yes
+STU1118,21,Male,BCA,Civil,6.96,1,4,,48,0,136,No
+STU1119,25,Female,B.Sc,Civil,6.9,0,0,33,,1,99,No
+STU1120,23,Male,B.Tech,Computer Science,8.05,,1,52,69,0,12,Yes
+STU1121,25,Female,B.Tech,Other,7.41,0,2,47,64,3,172,No
+STU1122,26,Male,B.Tech,IT,5.07,2,1,59,98,0,113,No
+STU1123,24,Female,BCA,Mathematics,7.94,0,1,57,74,0,49,Yes
+STU1124,24,Female,B.Sc,Mechanical,7.6,,1,40,68,0,97,No
+STU1125,23,Male,B.Tech,Electronics,9.13,0,2,88,56,1,72,Yes
+STU1126,20,,B.Tech,Other,7.33,,3,55,71,1,,Yes
+STU1127,25,Female,B.Tech,Mathematics,6.78,0,1,63,69,0,120,Yes
+STU1128,26,Female,B.Tech,Other,7.04,0,3,65,69,3,76,No
+STU1129,26,Male,B.Tech,Electronics,7.78,1,4,83,74,1,15,Yes
+STU1130,21,Female,B.Tech,Mechanical,5,2,2,54,60,0,21,No
+STU1131,23,Male,B.Tech,Mechanical,5.43,1,4,,87,0,120,Yes
+STU1132,22,Male,BCA,Computer Science,7.48,0,2,77,,1,23,No
+STU1133,24,Male,BCA,Mechanical,6.6,1,1,,84,0,72,Yes
+STU1134,22,Female,MCA,Mathematics,7.61,1,3,62,54,1,104,No
+STU1135,25,Female,MCA,IT,7.71,0,,70,79,0,,Yes
+STU1136,22,Male,B.Sc,IT,8.79,1,2,84,50,0,54,Yes
+STU1137,21,Male,MCA,Mathematics,6.55,3,5,64,54,1,117,Yes
+STU1138,24,Female,B.Tech,Other,6.58,1,4,69,75,0,0,Yes
+STU1139,26,Male,B.Tech,IT,8.12,0,2,60,60,,72,Yes
+STU1140,22,Male,MCA,Mechanical,6.8,1,1,,80,4,139,No
+STU1141,24,Male,B.Tech,Computer Science,6.43,3,4,54,64,0,75,Yes
+STU1142,24,Female,B.Sc,Civil,6.64,1,3,60,45,0,67,No
+STU1143,22,Male,B.Tech,Mechanical,6.96,0,2,70,72,0,0,No
+STU1144,20,Male,M.Tech,IT,7.75,2,2,76,68,0,16,Yes
+STU1145,22,Female,BCA,IT,8.19,0,0,53,50,0,93,No
+STU1146,21,Female,B.Tech,Other,7.64,0,1,73,82,0,144,Yes
+STU1147,20,Female,B.Tech,Mathematics,6.74,,3,68,76,0,102,Yes
+STU1148,24,Male,B.Tech,Mathematics,6.1,2,5,62,47,2,,No
+STU1149,24,Female,B.Tech,Mathematics,6.94,1,0,66,72,0,11,No
+STU1150,25,Male,B.Tech,Electronics,7.99,,1,37,67,0,81,No
+STU1151,24,Female,B.Tech,Electronics,9.94,1,2,71,,0,51,Yes
+STU1152,21,Female,B.Tech,IT,7.87,0,3,94,62,1,64,Yes
+STU1153,25,Female,B.Tech,Electronics,5.77,0,3,51,,0,149,No
+STU1154,20,Male,B.Tech,Civil,7.41,0,0,98,57,2,23,No
+STU1155,24,Male,B.Tech,Mechanical,7.87,,2,69,64,0,144,Yes
+STU1156,22,Male,,Mathematics,7.17,0,3,71,76,1,121,No
+STU1157,26,Male,B.Tech,Mechanical,6.79,2,2,76,49,0,5,Yes
+STU1158,20,Male,B.Sc,Computer Science,7.38,1,2,73,65,0,146,Yes
+STU1159,24,Male,BCA,Electronics,6.16,2,5,53,92,0,73,Yes
+STU1160,21,Male,B.Tech,Mathematics,8.91,0,2,59,79,2,98,No
+STU1161,26,Male,B.Tech,IT,5.12,1,1,,46,0,77,No
+STU1162,21,Male,BCA,Electronics,8.91,0,2,72,65,4,65,No
+STU1163,24,Male,B.Tech,Electronics,8.93,0,3,94,79,1,47,No
+STU1164,24,Female,B.Tech,Computer Science,7.46,0,2,78,74,0,72,Yes
+STU1165,22,Male,B.Tech,Computer Science,7.02,0,1,,71,,144,No
+STU1166,21,Male,B.Tech,Computer Science,,1,3,54,90,0,65,Yes
+STU1167,26,Male,MCA,Mechanical,6.88,,5,59,86,0,25,No
+STU1168,20,Female,B.Sc,Computer Science,6.52,1,0,53,53,0,63,Yes
+STU1169,25,Female,B.Tech,Mathematics,7.56,0,4,100,72,1,12,No
+STU1170,22,Male,B.Sc,Other,7.26,,2,,76,0,1,Yes
+STU1171,23,Male,BCA,Mechanical,8.88,0,2,61,56,1,86,Yes
+STU1172,24,,B.Sc,Computer Science,7.57,0,3,58,66,0,37,Yes
+STU1173,22,Male,B.Tech,Civil,8.95,0,1,87,84,0,20,Yes
+STU1174,21,Male,B.Tech,,,3,3,89,74,0,109,Yes
+STU1175,24,Female,B.Sc,Mechanical,7.12,2,,56,52,1,10,Yes
+STU1176,20,Male,B.Tech,Mathematics,7.15,0,2,,68,3,98,No
+STU1177,20,Male,B.Sc,Other,7.49,1,4,67,53,4,133,No
+STU1178,20,Female,B.Sc,,7.98,0,4,,66,1,98,Yes
+STU1179,25,Female,B.Tech,Computer Science,,0,2,64,68,2,74,No
+STU1180,24,Male,B.Tech,Other,6.9,0,5,49,49,0,45,No
+STU1181,24,Male,B.Tech,Electronics,9.13,1,,84,57,0,100,Yes
+STU1182,22,Male,M.Tech,,6.78,0,3,,71,0,56,Yes
+STU1183,25,Male,B.Sc,Computer Science,5.57,0,3,77,48,3,98,No
+STU1184,26,Male,B.Tech,Computer Science,8.17,2,2,70,95,2,20,Yes
+STU1185,23,Female,,Electronics,9.33,1,4,60,93,2,85,Yes
+STU1186,22,Female,B.Sc,Mathematics,6.49,1,5,80,59,1,44,No
+STU1187,20,Male,MCA,Electronics,5,3,1,43,49,,,No
+STU1188,25,Male,M.Tech,,5.6,1,3,36,71,2,81,No
+STU1189,20,Male,B.Tech,Mechanical,6.06,0,5,48,54,1,,Yes
+STU1190,26,Male,B.Tech,Mathematics,8.6,2,2,76,92,1,113,No
+STU1191,21,Male,B.Tech,Civil,7.39,0,2,,42,0,77,No
+STU1192,25,Female,B.Tech,Civil,8.04,3,1,82,59,0,11,No
+STU1193,25,Male,B.Tech,Other,5.11,3,0,54,,2,53,Yes
+STU1194,23,Female,BCA,Civil,8.85,0,1,64,49,2,65,No
+STU1195,25,Male,B.Tech,IT,7.59,0,3,85,89,1,124,Yes
+STU1196,23,Female,BCA,Mechanical,8.43,3,3,81,43,1,,Yes
+STU1197,25,Female,B.Tech,IT,6.88,1,3,55,75,0,,No
+STU1198,23,Female,B.Tech,IT,6.77,0,1,76,80,1,42,No
+STU1199,26,Female,B.Tech,Civil,7.67,1,3,75,63,1,54,No
+STU1200,24,Male,B.Tech,IT,,0,2,75,69,0,97,Yes
+STU1201,20,Male,B.Tech,Computer Science,7.44,1,5,63,71,1,72,No
+STU1202,20,Male,B.Tech,Civil,7.81,2,2,60,62,0,106,Yes
+STU1203,24,Male,B.Tech,Other,7.12,1,2,69,76,0,103,No
+STU1204,21,Male,B.Tech,Civil,7.82,1,1,78,66,0,10,Yes
+STU1205,23,Male,BCA,Computer Science,7.76,0,3,57,86,0,42,Yes
+STU1206,20,Male,B.Tech,Other,,2,2,60,100,0,159,Yes
+STU1207,24,Female,MCA,Computer Science,5,1,1,41,73,0,61,No
+STU1208,21,Female,B.Tech,Civil,7.95,0,0,,55,0,67,Yes
+STU1209,21,Male,B.Tech,Mathematics,7.37,2,4,69,54,1,185,Yes
+STU1210,20,Female,B.Tech,Electronics,,1,2,65,69,0,104,No
+STU1211,20,Male,B.Tech,Electronics,,1,2,48,54,0,58,Yes
+STU1212,25,Female,BCA,,6.19,2,2,51,59,0,83,No
+STU1213,20,,B.Sc,Mathematics,6.99,1,4,64,79,0,141,Yes
+STU1214,22,Female,B.Tech,Civil,8.05,1,3,59,63,4,64,No
+STU1215,23,Male,B.Sc,IT,6.14,0,3,,71,0,83,No
+STU1216,20,Female,B.Tech,IT,7.88,1,0,51,37,1,36,No
+STU1217,21,Female,BCA,Mechanical,5,1,2,47,83,0,156,Yes
+STU1218,24,Female,B.Sc,Mechanical,6.92,1,0,71,39,0,,No
+STU1219,25,Male,B.Sc,Mechanical,6.76,0,3,,73,0,0,Yes
+STU1220,21,Female,B.Tech,IT,7.08,1,2,80,68,2,83,No
+STU1221,22,Female,B.Sc,Mechanical,8.43,1,2,60,60,4,0,Yes
+STU1222,25,Other,B.Tech,Civil,8.1,1,2,50,74,,141,Yes
+STU1223,24,Male,BCA,Electronics,6.01,0,1,61,55,2,97,Yes
+STU1224,24,Other,MCA,Mechanical,6.54,0,3,65,61,0,29,No
+STU1225,21,Female,MCA,Mechanical,,1,3,77,64,0,29,Yes
+STU1226,22,Male,B.Sc,IT,7.23,0,2,66,62,0,158,Yes
+STU1227,26,Female,B.Tech,Electronics,6.82,0,3,62,74,0,83,Yes
+STU1228,26,Female,MCA,Computer Science,7.61,0,,91,96,0,67,Yes
+STU1229,21,Male,BCA,Civil,6.72,3,3,70,73,2,60,Yes
+STU1230,23,,B.Sc,Civil,6.07,1,2,,71,0,80,No
+STU1231,26,Male,BCA,Mechanical,5.81,2,5,42,38,2,2,No
+STU1232,21,Male,B.Tech,Electronics,8.27,1,2,90,72,0,83,Yes
+STU1233,26,Male,,IT,6.77,0,1,75,81,3,84,No
+STU1234,24,Male,B.Tech,Electronics,7.04,0,1,87,,0,54,Yes
+STU1235,21,Male,M.Tech,Mathematics,5.87,1,3,52,75,0,18,No
+STU1236,22,Female,B.Sc,Electronics,8.52,1,4,54,70,0,154,Yes
+STU1237,21,Other,B.Tech,Computer Science,8.87,0,1,69,96,1,123,Yes
+STU1238,22,Male,M.Tech,Electronics,5,1,2,38,53,0,40,No
+STU1239,20,Male,B.Sc,Other,8.6,1,3,83,80,4,100,Yes
+STU1240,22,Male,BCA,IT,9.31,1,3,75,58,0,176,Yes
+STU1241,23,Female,MCA,Computer Science,5.92,2,2,43,78,0,54,No
+STU1242,22,Female,BCA,Mechanical,5.74,2,2,63,97,0,101,Yes
+STU1243,26,Male,MCA,Electronics,5.7,1,2,48,,1,51,Yes
+STU1244,22,Female,BCA,Mechanical,8.28,1,2,61,59,1,0,Yes
+STU1245,25,Male,MCA,Civil,8.07,2,3,56,81,0,105,Yes
+STU1246,25,Male,B.Tech,Other,5.64,1,2,41,88,0,33,Yes
+STU1247,20,Male,MCA,IT,6.14,2,2,54,62,0,123,No
+STU1248,26,Female,B.Tech,Computer Science,6.92,0,2,64,55,0,81,No
+STU1249,25,Female,BCA,IT,7.22,2,1,46,80,0,80,Yes
+STU1250,22,Male,,Mechanical,6.88,,4,61,30,0,9,No
+STU1251,21,Female,B.Tech,Computer Science,6.64,3,1,73,47,4,55,No
+STU1252,26,Male,B.Tech,Other,6.24,0,1,48,,2,,No
+STU1253,21,Female,B.Tech,Mechanical,7.02,1,2,72,41,1,105,No
+STU1254,21,Male,B.Tech,Electronics,7.83,1,1,86,77,0,36,Yes
+STU1255,25,Female,B.Sc,Computer Science,,3,3,45,71,0,37,Yes
+STU1256,22,Female,B.Sc,Mathematics,7.65,1,4,81,39,0,99,No
+STU1257,22,Female,M.Tech,Civil,6.54,2,2,83,61,0,84,No
+STU1258,24,Male,B.Sc,Computer Science,5,2,2,60,,0,43,No
+STU1259,20,Male,B.Tech,Civil,7.19,,2,75,47,0,124,Yes
+STU1260,21,Male,B.Sc,IT,6.39,1,2,57,76,0,119,No
+STU1261,25,Male,B.Tech,Mechanical,6.24,,1,49,91,0,112,Yes
+STU1262,21,Male,MCA,Mechanical,8.0,1,4,,100,,58,Yes
+STU1263,22,Male,BCA,Computer Science,5.98,0,2,61,67,0,0,No
+STU1264,22,Female,BCA,Electronics,,,2,59,84,2,14,No
+STU1265,24,Male,B.Sc,Mathematics,6.81,0,3,74,80,0,60,Yes
+STU1266,22,Male,B.Sc,IT,7.25,2,3,,,0,111,Yes
+STU1267,24,Female,B.Tech,Mechanical,7.67,1,0,58,44,0,48,Yes
+STU1268,23,Male,,Computer Science,8.17,0,1,85,58,1,28,Yes
+STU1269,23,,B.Tech,Other,8.32,1,2,76,67,0,0,No
+STU1270,22,Female,B.Tech,IT,7.11,2,0,47,56,0,75,Yes
+STU1271,24,Female,B.Tech,Computer Science,8.77,1,1,86,,0,,Yes
+STU1272,24,Male,B.Sc,Civil,9.37,0,4,77,75,0,,Yes
+STU1273,23,Male,B.Sc,Other,6.99,1,4,80,57,0,89,Yes
+STU1274,26,Female,BCA,Computer Science,8.46,,1,65,57,0,37,Yes
+STU1275,25,Male,M.Tech,Mathematics,8.91,1,2,75,53,0,8,Yes
+STU1276,22,Male,B.Tech,Electronics,6.3,0,4,68,47,0,61,No
+STU1277,23,Female,B.Tech,Computer Science,7.19,2,3,,84,0,75,Yes
+STU1278,21,Male,B.Tech,Civil,8.28,1,2,35,30,0,5,Yes
+STU1279,22,Male,B.Tech,Mechanical,7.91,0,1,70,82,1,123,Yes
+STU1280,26,Female,B.Tech,Electronics,7.7,0,1,55,91,0,77,No
+STU1281,26,Female,B.Tech,Electronics,6.1,2,4,47,88,0,19,No
+STU1282,23,Male,B.Tech,Civil,8.36,1,0,69,49,0,75,Yes
+STU1283,23,Male,MCA,,7.71,1,3,83,89,1,97,Yes
+STU1284,20,Male,B.Tech,Electronics,5.24,2,2,62,52,0,124,Yes
+STU1285,22,Female,B.Tech,Other,6.09,2,,61,,,70,Yes
+STU1286,26,Male,B.Tech,IT,8.98,1,2,57,57,4,110,No
+STU1287,24,Female,BCA,Mechanical,9.28,1,1,85,68,0,144,Yes
+STU1288,26,Male,B.Sc,Mathematics,7.99,0,1,62,65,1,98,No
+STU1289,24,Female,B.Tech,Mechanical,,1,0,64,93,0,28,Yes
+STU1290,21,Female,B.Tech,Mathematics,6.94,3,3,54,75,0,0,Yes
+STU1291,25,Female,M.Tech,Mathematics,6.04,2,3,53,,0,35,No
+STU1292,25,Male,B.Sc,Mathematics,7.26,1,2,68,60,0,52,Yes
+STU1293,26,Female,B.Tech,Electronics,8.92,1,3,79,67,0,87,Yes
+STU1294,20,Male,MCA,Computer Science,6.79,1,0,73,57,0,103,No
+STU1295,21,Female,B.Tech,Electronics,6.84,0,0,68,80,0,27,No
+STU1296,24,Male,B.Tech,Computer Science,6.77,2,3,61,48,0,86,Yes
+STU1297,23,Female,MCA,Computer Science,7.22,0,,44,61,1,12,No
+STU1298,25,Male,B.Sc,Mechanical,8.99,0,2,86,53,2,81,No
+STU1299,21,Female,B.Tech,Mathematics,7.19,2,0,61,62,0,93,Yes
+STU1300,26,Female,BCA,,,,3,48,98,1,100,Yes
+STU1301,26,Female,B.Tech,IT,7.82,1,4,71,81,0,45,Yes
+STU1302,21,Male,B.Tech,Computer Science,7.78,1,2,88,63,0,0,Yes
+STU1303,25,Male,,,8.55,0,1,,93,1,161,Yes
+STU1304,21,Male,BCA,Computer Science,6.64,0,3,67,73,0,11,Yes
+STU1305,23,Female,BCA,Computer Science,6.83,,1,35,,1,83,No
+STU1306,22,Female,B.Tech,Electronics,5.83,3,3,47,55,0,106,Yes
+STU1307,20,Female,B.Tech,Civil,7.49,3,5,79,53,0,45,Yes
+STU1308,26,Female,B.Tech,,,0,5,63,,1,119,No
+STU1309,23,Male,,Civil,8.05,1,3,65,95,2,64,Yes
+STU1310,20,Male,B.Tech,Electronics,8.34,,,85,92,0,19,Yes
+STU1311,25,Male,B.Tech,IT,6.61,2,2,69,68,1,74,No
+STU1312,22,Female,M.Tech,IT,6.92,2,3,46,84,0,54,Yes
+STU1313,24,Male,B.Tech,Mathematics,,1,2,80,80,0,77,Yes
+STU1314,24,Female,B.Tech,IT,6.34,0,2,40,47,3,131,No
+STU1315,25,Male,BCA,Civil,7.92,1,5,71,48,0,195,No
+STU1316,26,Male,B.Tech,Other,5.29,1,1,58,69,0,60,No
+STU1317,24,Male,MCA,Other,7.89,2,4,60,60,0,126,Yes
+STU1318,20,Male,MCA,Mechanical,,0,2,64,73,0,47,No
+STU1319,25,Male,B.Tech,Mathematics,7.91,3,2,50,53,0,131,No
+STU1320,20,Male,B.Tech,Electronics,6.72,1,1,68,73,0,206,No
+STU1321,22,Female,MCA,Mechanical,5.96,1,0,77,59,0,,Yes
+STU1322,26,Male,B.Sc,Mechanical,7.41,1,1,72,77,1,,No
+STU1323,23,Female,B.Sc,IT,7.06,0,0,52,,0,0,No
+STU1324,22,Male,B.Tech,Electronics,7.35,0,4,,56,0,53,Yes
+STU1325,24,Female,BCA,IT,6.91,1,2,,80,0,149,No
+STU1326,24,Female,B.Sc,IT,8.85,0,3,55,36,1,149,Yes
+STU1327,25,Female,B.Tech,Other,7.5,1,2,64,61,1,57,No
+STU1328,21,Female,BCA,Computer Science,7.06,1,3,77,60,0,76,Yes
+STU1329,22,Female,B.Tech,IT,7.91,0,2,58,69,0,72,No
+STU1330,22,Male,B.Tech,Mechanical,,1,1,59,74,1,,Yes
+STU1331,20,Female,BCA,Computer Science,7.38,0,2,61,83,0,,No
+STU1332,24,Male,MCA,Mathematics,7.62,1,3,58,75,0,59,No
+STU1333,25,Male,B.Tech,Other,9.88,1,2,100,49,0,109,Yes
+STU1334,25,Male,B.Tech,Mechanical,7.97,2,3,92,48,1,63,No
+STU1335,26,Female,BCA,Other,7.25,1,4,69,75,1,110,Yes
+STU1336,26,Female,B.Tech,IT,5.9,1,1,31,71,1,67,No
+STU1337,26,Male,B.Tech,Mechanical,8.16,0,2,93,79,0,81,Yes
+STU1338,23,Male,B.Tech,,7.78,0,1,49,,1,53,No
+STU1339,25,Male,B.Tech,Mathematics,8.91,1,1,92,71,0,128,Yes
+STU1340,22,,B.Tech,Mathematics,6.22,0,3,74,70,0,97,Yes
+STU1341,22,Female,B.Tech,Other,8.31,0,2,82,72,0,135,Yes
+STU1342,26,,B.Tech,Mechanical,9.29,1,1,76,60,1,114,Yes
+STU1343,26,Male,B.Tech,Mechanical,6.37,1,2,36,66,0,128,No
+STU1344,25,Female,B.Tech,Civil,6.66,0,3,72,76,0,45,Yes
+STU1345,21,Male,B.Tech,Other,5.22,2,3,51,44,0,145,No
+STU1346,20,Female,B.Tech,Electronics,8.34,1,1,72,93,0,185,Yes
+STU1347,25,Male,B.Tech,Mechanical,7.63,0,4,74,73,1,,Yes
+STU1348,26,Female,BCA,Electronics,7.64,1,1,60,68,1,71,Yes
+STU1349,26,Female,B.Tech,IT,7.27,3,2,59,57,,154,Yes
+STU1350,22,Male,B.Tech,,8.61,0,2,66,38,0,71,Yes
+STU1351,21,Male,B.Tech,Computer Science,7.91,0,2,77,63,0,30,Yes
+STU1352,20,Female,B.Tech,Electronics,,0,2,67,57,1,72,No
+STU1353,24,Female,B.Tech,Civil,5.33,0,2,41,80,1,58,No
+STU1354,25,Female,B.Tech,Electronics,7.83,1,0,,45,0,110,Yes
+STU1355,21,Female,B.Tech,Civil,,2,1,66,71,0,,Yes
+STU1356,26,Female,BCA,Civil,6.69,1,2,,57,1,92,Yes
+STU1357,26,Male,B.Tech,Other,6.39,1,1,38,52,0,123,No
+STU1358,20,Male,B.Sc,IT,8.85,0,1,74,61,0,,Yes
+STU1359,26,,B.Tech,Computer Science,7.7,0,4,,73,0,147,Yes
+STU1360,25,Female,B.Tech,IT,7.28,0,2,71,89,,49,No
+STU1361,23,Female,B.Sc,Mathematics,6.35,,4,47,56,0,46,No
+STU1362,21,Female,,IT,5.75,0,5,63,86,0,131,Yes
+STU1363,26,Male,B.Tech,Civil,6.33,0,2,87,,0,57,No
+STU1364,20,Male,MCA,Electronics,8.46,0,2,64,70,0,82,No
+STU1365,26,Female,MCA,Computer Science,6.53,2,2,83,58,0,98,Yes
+STU1366,22,Female,B.Tech,Civil,9.04,1,,72,,3,25,No
+STU1367,25,Female,BCA,Mechanical,7.17,0,1,57,56,1,,Yes
+STU1368,25,Female,MCA,Other,8.66,0,3,74,87,0,55,Yes
+STU1369,23,Female,B.Tech,Mechanical,6.52,1,3,45,78,0,111,Yes
+STU1370,22,Male,B.Sc,Civil,,0,4,,92,0,112,No
+STU1371,26,Female,B.Tech,Other,8.82,2,3,47,66,0,70,Yes
+STU1372,24,Female,B.Tech,Civil,9.32,0,2,59,70,0,115,Yes
+STU1373,20,Male,B.Sc,Mathematics,6.95,1,0,61,65,1,70,No
+STU1374,20,Female,B.Tech,Civil,,,3,69,71,0,46,Yes
+STU1375,26,Male,B.Sc,,,2,4,67,68,2,7,Yes
+STU1376,20,Male,B.Sc,Mathematics,6.26,2,3,63,66,0,125,No
+STU1377,26,Male,B.Tech,Mathematics,,1,0,84,75,0,0,Yes
+STU1378,26,Female,B.Sc,Mechanical,7.77,2,3,57,88,0,,Yes
+STU1379,25,Female,B.Sc,Mechanical,7.57,1,0,70,,0,70,Yes
+STU1380,21,Male,B.Tech,,8.21,0,2,78,,0,90,Yes
+STU1381,26,Male,MCA,IT,5.64,0,2,48,84,3,47,Yes
+STU1382,25,Male,BCA,Computer Science,7.12,1,3,77,85,0,50,Yes
+STU1383,23,Male,B.Tech,Mathematics,,0,0,70,75,0,23,No
+STU1384,25,Female,BCA,Computer Science,6.73,1,2,63,84,4,149,No
+STU1385,21,Male,B.Sc,Other,6.56,1,4,36,47,0,105,No
+STU1386,26,Female,B.Tech,Civil,6.61,1,0,71,45,0,102,Yes
+STU1387,20,Male,B.Tech,Mathematics,8.71,0,4,74,67,4,55,No
+STU1388,25,Male,BCA,Mathematics,6.93,,3,60,61,0,81,Yes
+STU1389,20,Male,B.Tech,IT,5.42,0,4,69,70,0,69,No
+STU1390,21,,BCA,Mathematics,6.07,0,1,47,83,0,20,No
+STU1391,26,Male,B.Tech,Computer Science,8.48,2,3,63,56,0,56,Yes
+STU1392,21,Female,B.Tech,Electronics,7.79,0,3,85,69,0,41,Yes
+STU1393,21,Male,B.Tech,Mechanical,7.05,2,0,52,47,0,,No
+STU1394,20,Female,B.Tech,Mathematics,9.16,2,3,86,41,0,51,Yes
+STU1395,23,Female,MCA,Other,7.55,0,2,72,53,3,107,No
+STU1396,25,Male,B.Tech,,8.46,2,2,73,62,0,61,Yes
+STU1397,25,Other,BCA,Computer Science,5.79,0,2,67,52,0,49,No
+STU1398,24,Female,BCA,Other,7.6,1,0,59,92,0,70,Yes
+STU1399,23,Male,MCA,Mathematics,5.5,2,2,,76,0,101,No
+STU1400,21,Female,MCA,IT,8.75,0,0,,74,1,133,No
+STU1401,24,Male,B.Sc,Electronics,9.42,0,3,76,62,0,14,No
+STU1402,22,,MCA,Civil,8.14,0,3,71,55,0,162,No
+STU1403,22,Female,B.Tech,Computer Science,8.09,2,4,63,82,3,0,Yes
+STU1404,20,Male,B.Tech,IT,8.83,0,1,59,88,0,54,Yes
+STU1405,26,Female,MCA,Other,6.39,2,4,43,55,1,57,Yes
+STU1406,20,Male,BCA,Other,8.3,0,2,73,63,0,37,No
+STU1407,23,Female,B.Sc,Computer Science,7.84,2,2,78,69,0,32,Yes
+STU1408,26,Female,B.Sc,Electronics,7.5,0,4,88,74,0,20,No
+STU1409,24,Female,B.Tech,IT,,1,2,74,68,0,95,No
+STU1410,25,Male,MCA,IT,8.05,3,3,58,72,1,50,Yes
+STU1411,25,Male,B.Tech,Mechanical,9.51,1,4,96,54,1,0,Yes
+STU1412,20,Male,B.Tech,Computer Science,8.48,2,3,77,59,0,89,Yes
+STU1413,26,Male,B.Sc,Civil,7.97,2,,92,76,0,0,Yes
+STU1414,23,Female,B.Tech,Computer Science,6.02,0,2,25,65,0,34,Yes
+STU1415,20,Female,B.Sc,Electronics,8.63,,2,84,,0,60,Yes
+STU1416,21,Female,MCA,Civil,,0,0,36,68,,48,No
+STU1417,26,Male,M.Tech,IT,6.43,1,0,53,25,0,34,No
+STU1418,22,Female,M.Tech,Mechanical,8.16,1,0,62,78,,214,Yes
+STU1419,24,Male,B.Tech,Mathematics,8.17,3,1,75,73,0,135,Yes
+STU1420,26,Male,B.Tech,Electronics,6.08,2,3,58,89,,12,Yes
+STU1421,22,Male,B.Tech,Electronics,7.08,0,2,60,89,,26,Yes
+STU1422,24,Male,B.Tech,Other,5.94,3,1,50,69,0,38,Yes
+STU1423,20,Female,B.Sc,Electronics,8.1,1,1,56,50,0,35,Yes
+STU1424,21,Male,B.Tech,IT,7.2,0,4,67,66,2,110,No
+STU1425,22,Male,M.Tech,Mathematics,9.83,1,1,99,78,0,115,Yes
+STU1426,26,Female,B.Sc,Electronics,7.45,0,3,57,60,2,83,No
+STU1427,21,Female,B.Tech,Mechanical,8.56,1,3,53,75,1,26,Yes
+STU1428,20,Female,B.Tech,Mathematics,7.32,0,4,49,58,4,124,No
+STU1429,24,Female,B.Tech,Other,8.07,0,2,58,67,0,72,Yes
+STU1430,22,Male,B.Tech,Mechanical,8.51,1,1,74,75,2,23,No
+STU1431,26,Male,B.Sc,Civil,,0,4,80,,1,,Yes
+STU1432,26,Female,BCA,Mechanical,7.12,1,4,59,82,0,33,No
+STU1433,20,Female,BCA,Other,7.99,1,2,67,61,0,46,Yes
+STU1434,26,Male,B.Tech,Electronics,6.77,0,3,68,57,0,65,Yes
+STU1435,20,Other,B.Tech,Civil,6.08,2,,66,77,1,141,Yes
+STU1436,20,Female,B.Tech,Other,8.63,1,3,66,64,3,102,Yes
+STU1437,23,Male,B.Tech,Mathematics,6.2,0,2,68,77,0,0,Yes
+STU1438,26,Female,MCA,Computer Science,8.03,,1,77,79,0,9,Yes
+STU1439,20,Male,BCA,Electronics,8.66,,4,49,70,1,66,Yes
+STU1440,23,Male,,Civil,7.02,1,2,47,47,0,76,No
+STU1441,25,,B.Sc,Mathematics,7.08,0,0,56,74,,0,Yes
+STU1442,22,Male,B.Tech,IT,8.99,1,1,73,63,0,62,Yes
+STU1443,23,Male,B.Tech,Computer Science,7.44,3,3,100,81,1,75,Yes
+STU1444,20,Female,B.Tech,IT,5.71,0,1,63,82,2,91,No
+STU1445,26,Female,B.Sc,Mechanical,7.98,2,5,58,100,1,0,Yes
+STU1446,23,Female,B.Tech,IT,7.73,,2,27,56,0,31,No
+STU1447,22,Female,BCA,,8.05,0,4,68,35,0,97,Yes
+STU1448,23,Male,B.Tech,IT,6.67,0,2,57,52,0,0,No
+STU1449,24,Male,BCA,Mathematics,8.92,1,0,80,89,0,91,Yes
+STU1450,26,Male,B.Tech,Civil,9.21,1,1,68,53,1,106,Yes
+STU1451,22,Other,MCA,Civil,5.22,2,0,64,61,2,83,No
+STU1452,24,Female,B.Tech,Other,8.67,1,2,86,68,,84,Yes
+STU1453,21,Male,B.Sc,Civil,7.65,2,2,48,79,0,55,Yes
+STU1454,25,Female,B.Tech,Civil,6.26,0,2,62,80,1,102,No
+STU1455,24,Male,M.Tech,IT,8.16,1,3,74,86,0,108,Yes
+STU1456,25,Female,B.Tech,Mathematics,,1,3,72,40,1,145,Yes
+STU1457,22,Female,B.Tech,Mathematics,8.27,0,1,100,84,0,,Yes
+STU1458,20,Female,,Mechanical,7.96,0,0,95,85,0,,Yes
+STU1459,24,Female,B.Tech,Other,6.78,,0,77,69,0,54,Yes
+STU1460,26,Female,BCA,Mathematics,6.99,,3,53,71,0,141,Yes
+STU1461,21,Female,B.Tech,Mathematics,7.0,3,3,59,75,1,2,Yes
+STU1462,20,Male,B.Tech,Other,8.54,3,2,78,72,0,101,Yes
+STU1463,22,Male,BCA,Mechanical,6.43,1,4,64,87,0,109,Yes
+STU1464,23,Female,,Computer Science,7.5,1,2,46,52,0,86,Yes
+STU1465,26,Male,B.Tech,Computer Science,7.26,2,3,78,56,0,128,No
+STU1466,21,Male,B.Sc,IT,9.28,1,0,59,50,2,150,No
+STU1467,24,Male,B.Tech,IT,7.56,1,2,64,81,0,153,Yes
+STU1468,22,Male,B.Tech,Mathematics,8.55,0,3,,56,0,17,No
+STU1469,22,Male,B.Sc,IT,7.28,2,4,30,83,0,57,No
+STU1470,23,Male,,Other,7.08,2,1,80,54,0,0,No
+STU1471,26,Male,B.Sc,Computer Science,8.58,2,4,,86,2,75,Yes
+STU1472,25,Female,BCA,Computer Science,8.01,1,1,74,72,2,100,No
+STU1473,23,Male,MCA,Electronics,8.95,0,2,89,77,0,0,Yes
+STU1474,23,Female,BCA,Computer Science,7.04,1,2,66,87,1,,Yes
+STU1475,23,,B.Sc,Electronics,7.91,0,2,69,56,1,72,No
+STU1476,20,Male,B.Tech,Computer Science,6.99,0,0,57,63,0,114,Yes
+STU1477,20,Male,B.Tech,IT,7.93,0,0,,66,,42,Yes
+STU1478,26,Male,MCA,Computer Science,7.34,0,3,60,56,1,82,No
+STU1479,23,Female,BCA,Mechanical,6.54,0,4,76,70,0,110,No
+STU1480,25,Female,BCA,Other,7.19,0,4,32,82,1,77,No
+STU1481,24,Female,MCA,Other,7.48,2,2,80,53,1,28,Yes
+STU1482,23,Female,B.Sc,Mathematics,7.06,0,,76,62,0,69,No
+STU1483,24,Female,MCA,Other,,2,1,39,62,0,110,Yes
+STU1484,20,Female,M.Tech,Mechanical,5.98,2,0,,87,0,53,Yes
+STU1485,26,Female,B.Tech,Electronics,9.04,0,0,90,49,0,55,Yes
+STU1486,24,Male,B.Tech,IT,,1,1,56,46,0,,Yes
+STU1487,22,Female,BCA,Computer Science,7.0,1,1,46,63,0,103,Yes
+STU1488,21,Male,B.Tech,Civil,6.85,1,2,50,40,1,38,No
+STU1489,23,Male,,Civil,7.65,1,2,50,,0,88,No
+STU1490,24,Male,B.Sc,Mathematics,7.22,2,3,77,60,0,115,Yes
+STU1491,26,Male,B.Sc,Mathematics,6.69,3,1,89,63,2,124,No
+STU1492,22,Female,MCA,Other,7.9,1,2,62,62,0,18,Yes
+STU1493,22,Other,B.Sc,IT,7.25,0,4,69,,4,89,Yes
+STU1494,23,Male,B.Tech,Mechanical,7.68,1,4,67,80,0,52,No
+STU1495,23,Female,B.Sc,Civil,8.28,3,1,,65,0,92,Yes
+STU1496,26,Female,B.Tech,Mechanical,7.89,0,3,66,97,1,59,No
+STU1497,21,Female,M.Tech,Mechanical,7.35,0,4,64,100,0,46,Yes
+STU1498,26,Female,B.Tech,Electronics,6.88,3,0,66,65,0,104,Yes
+STU1499,20,Male,B.Tech,Electronics,8.38,0,5,65,72,0,55,Yes
+STU1500,22,Female,B.Tech,Mechanical,5.59,2,0,59,56,0,109,No
